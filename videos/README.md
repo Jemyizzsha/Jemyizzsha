@@ -7,6 +7,7 @@ Video tips penjagaan baby dalam bentuk animasi, format **menegak 1080×1920 (9:1
 | # | Tajuk | Tempoh | Fail |
 |---|-------|--------|------|
 | 01 | Baby lapar ke? 3 peringkat tanda lapar | 32 saat | `output/01-tanda-baby-lapar.mp4` |
+| 02 | ABC tidur selamat baby (dengan voiceover) | 63 saat | `output/02-tidur-selamat.mp4` |
 
 ## Cara ia dibina
 
@@ -34,6 +35,21 @@ python3 make-music.py 32.5 01-tanda-baby-lapar/music.wav     # muzik (ikut tempo
 node render.js 01-tanda-baby-lapar --still 5,15,25            # semak cepat beberapa frame (PNG)
 node render.js 01-tanda-baby-lapar 01-tanda-baby-lapar/music.wav   # render penuh → output/
 ```
+
+### Video dengan voiceover (contoh: 02)
+
+```bash
+cd videos/02-tidur-selamat
+# 1. Sunting VO: buang ayat terulang (43.3–48.35s) & nafas (60.2–62.0s), bersihkan & seimbangkan suara
+ffmpeg -y -i voiceover-asal.m4a -filter_complex "[0]atrim=0:43.3,asetpts=N/SR/TB[a];[0]atrim=48.35:60.2,asetpts=N/SR/TB[b];[0]atrim=62.0:69.3,asetpts=N/SR/TB[c];[a][b][c]concat=n=3:v=0:a=1,highpass=f=80,afftdn=nf=-35,acompressor=threshold=-20dB:ratio=3:attack=10:release=200,loudnorm=I=-16:TP=-1.5:LRA=9,aresample=44100,apad=whole_dur=63.5[o]" -map "[o]" -ac 2 voiceover.wav
+# 2. Muzik latar, diperlahankan automatik bila ada suara
+python3 ../make-music.py 63.5 music.wav
+ffmpeg -y -i voiceover.wav -i music.wav -filter_complex "[0]asplit[v1][v2];[1]volume=0.55[m];[m][v1]sidechaincompress=threshold=0.02:ratio=8:attack=30:release=500[md];[v2][md]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[o]" -map "[o]" mix.wav
+# 3. Render
+cd .. && node render.js 02-tidur-selamat 02-tidur-selamat/mix.wav
+```
+
+Masa animasi (`animation-delay`) dalam `index.html` diselaraskan dengan masa setiap perkataan dalam `voiceover.wav`.
 
 Untuk video baharu: salin folder `01-tanda-baby-lapar`, tukar teks & masa (`animation-delay`), dan kemas kini baris `<!-- DURATION: ... -->`.
 
