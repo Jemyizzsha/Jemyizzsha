@@ -11,11 +11,13 @@ body{background:#FFF4E8;font-family:Nunito,"Noto Color Emoji",sans-serif;color:#
 #stage{position:relative;width:1080px;height:1920px;overflow:hidden}
 
 /* ---------- jenama & progres ---------- */
-.brand{position:absolute;top:96px;left:90px;z-index:50;display:flex;align-items:center;gap:14px;
-  background:#fff;border-radius:60px;padding:14px 34px 14px 18px;box-shadow:0 8px 24px rgba(120,80,100,.12);
-  font:600 40px Fredoka,"Noto Color Emoji";color:#E2728F}
-.brand .dot{width:58px;height:58px;border-radius:50%;background:#FFE1EA;display:grid;place-items:center;font-size:34px}
-.progress{position:absolute;top:56px;left:90px;right:90px;height:10px;border-radius:10px;background:rgba(74,59,82,.1);z-index:50;overflow:hidden}
+.brand{position:absolute;top:80px;left:80px;z-index:50;display:flex;align-items:center;gap:16px;
+  filter:drop-shadow(0 6px 14px rgba(120,80,100,.2))}
+.brand .ic{width:100px;height:100px;border-radius:50%;border:5px solid #fff}
+.brand .wm{height:98px}
+.outroLogo{margin-top:44px}
+.outroLogo img{display:block;width:520px;filter:drop-shadow(0 12px 24px rgba(220,107,140,.3))}
+.progress{position:absolute;top:44px;left:90px;right:90px;height:10px;border-radius:10px;background:rgba(74,59,82,.1);z-index:50;overflow:hidden}
 .progress i{display:block;height:100%;background:linear-gradient(90deg,#FF9AB3,#FFC36B);border-radius:10px;transform-origin:left;animation:grow linear both}
 @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 
