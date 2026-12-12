@@ -10,6 +10,7 @@ Video tips penjagaan baby dalam bentuk animasi, format **menegak 1080×1920 (9:1
 | 02 | ABC tidur selamat baby (dengan voiceover) | 63 saat | `output/02-tidur-selamat.mp4` |
 | 03 | 3 cara sendawakan baby (dengan voiceover) | 96 saat | `output/03-sendawa-baby.mp4` |
 | 04 | Cara mandikan baby newborn (suara ElevenLabs: Syalala, eleven_v4) | 70 saat | `output/04-mandi-newborn.mp4` |
+| 05 | Cara jaga tali pusat baby (suara ElevenLabs: Syalala, eleven_v4) | 61 saat | `output/05-tali-pusat.mp4` |
 
 ## Cara ia dibina
 
