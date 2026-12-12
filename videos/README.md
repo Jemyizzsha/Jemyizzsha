@@ -8,6 +8,7 @@ Video tips penjagaan baby dalam bentuk animasi, format **menegak 1080×1920 (9:1
 |---|-------|--------|------|
 | 01 | Baby lapar ke? 3 peringkat tanda lapar | 32 saat | `output/01-tanda-baby-lapar.mp4` |
 | 02 | ABC tidur selamat baby (dengan voiceover) | 63 saat | `output/02-tidur-selamat.mp4` |
+| 03 | 3 cara sendawakan baby (dengan voiceover) | 96 saat | `output/03-sendawa-baby.mp4` |
 
 ## Cara ia dibina
 
@@ -18,6 +19,7 @@ videos/
 ├── assets/
 │   ├── common.css      ← gaya, warna & animasi yang dikongsi semua video
 │   ├── baby.js         ← watak bayi "Comel" (mata, mulut, air mata, botol, dll.)
+│   ├── people.js       ← ilustrasi mak + baby (posisi sendawa: bahu, riba, meniarap)
 │   └── fonts/          ← Fredoka & Nunito (lesen OFL, bebas digunakan)
 ├── 01-tanda-baby-lapar/
 │   ├── index.html      ← skrip & susunan babak video
