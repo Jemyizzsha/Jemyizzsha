@@ -135,3 +135,34 @@ Follow @infosicomel untuk tips baby setiap hari.
 
 #infosicomel #talipusat #newborn #tipsbaby #penjagaanbayi #babycare #parentingmalaysia #ibubaru #pantang #ibuberpantang
 ```
+
+---
+
+## 06 · Baby Cukup Susu? Tengok Lampin!
+
+```
+Risau baby tak cukup susu? Jawapannya ada dalam lampin! 🧷💧
+
+💧 Lampin basah minggu pertama (ikut umur baby):
+Hari 1 → 1+ · Hari 2 → 2+ · Hari 3 → 3+ … tambah satu setiap hari
+✅ Hari 6 ke atas: 6+ lampin basah setiap 24 jam, lampin terasa berat, air kencing jernih atau kuning pucat
+
+💩 Warna najis berubah:
+⚫ Hari 1–2: hitam & melekit (mekonium, normal)
+🟢 Hari 3–4: kehijauan
+🟡 ±Hari 5: kuning
+Baby menyusu badan biasanya berak 2+ kali sehari dalam minggu-minggu awal.
+
+🚨 Jumpa doktor jika:
+• Lampin basah kurang dari sepatutnya
+• Air kencing kuning pekat
+• Najis masih hitam selepas Hari 4
+• Baby terlalu lesu, susah dikejut untuk menyusu
+
+Save untuk rujukan minggu pertama! 👶
+Follow @infosicomel untuk tips baby setiap hari.
+
+ℹ️ Info umum sahaja. Rujuk doktor, jururawat atau kaunselor laktasi jika risau.
+
+#infosicomel #lampinbaby #cukupsusu #newborn #tipsbaby #penyusuansusuibu #ibumenyusu #parentingmalaysia #ibubaru #pantang
+```

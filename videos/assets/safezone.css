@@ -1,0 +1,10 @@
+/* Zon selamat TikTok / Reels (1080x1920). Guna: <body class="tt"> + link fail ni selepas common.css.
+   Kotak selamat (SAFE dalam check-safe.js): x 64–940, y 170–1440.
+   - Atas 0–170: bar status + tab "Following | For You"
+   - Kanan x>940: butang like/komen/share/profil
+   - Bawah y>1440: nama akaun, caption, muzik, bar navigasi */
+.tt .progress{display:none}
+.tt .brand{top:176px;left:64px;gap:12px}
+.tt .brand .ic{width:76px;height:76px;border-width:4px}
+.tt .brand .wm{height:74px}
+.tt .content{top:280px;bottom:490px;left:64px;right:140px}

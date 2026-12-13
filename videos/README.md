@@ -11,6 +11,7 @@ Video tips penjagaan baby dalam bentuk animasi, format **menegak 1080×1920 (9:1
 | 03 | 3 cara sendawakan baby (dengan voiceover) | 96 saat | `output/03-sendawa-baby.mp4` |
 | 04 | Cara mandikan baby newborn (suara ElevenLabs: Syalala, eleven_v4) | 70 saat | `output/04-mandi-newborn.mp4` |
 | 05 | Cara jaga tali pusat baby (suara ElevenLabs: Syalala, eleven_v4) | 61 saat | `output/05-tali-pusat.mp4` |
+| 06 | Baby cukup susu? Tengok lampin! (ElevenLabs, ikut zon selamat TikTok) | 66 saat | `output/06-lampin-cukup-susu.mp4` |
 
 ## Cara ia dibina
 
@@ -63,6 +64,17 @@ Ekspresi bayi yang tersedia (dalam `data-baby`):
 - `mouth`: `smile`, `o`, `wavy`, `cry`
 - `brows`: `worried` · `tears`: `true` · `hand`: `true` (tangan ke mulut) · `bottle`: `true`
 - `blush`: `red` · `suit`: warna baju · `headAnim`: `tilt`, `turn` · `bodyAnim`: `wiggle`, `shake`
+
+## 📱 Zon selamat TikTok / Reels (mulai video 06)
+
+UI TikTok menutup bahagian atas (tab "Following | For You"), kanan (butang like/komen/share) dan bawah (nama, caption, muzik).
+Semua isi penting mesti dalam kotak **x 64–940, y 170–1440** (1080×1920).
+
+- Tambah `<link rel="stylesheet" href="../assets/safezone.css">` selepas `common.css` dan `<body class="tt">`. Ini mengalihkan logo ke dalam zon selamat, menyembunyikan bar progres dan mengecilkan `.content`.
+- Semak automatik: `node check-safe.js <folder>` menyemak setiap elemen pada setiap 0.25 saat. Ia melaporkan apa-apa yang terkeluar lebih 0.6 saat; animasi masuk/keluar yang sekejap diabaikan.
+- Semak dengan mata: `node render.js <folder> --still 5,20 --safe` melukis lapisan UI TikTok (merah = kawasan tertutup, kotak hijau = zon selamat).
+
+> Video 01–05 dibuat sebelum ni dan ada bahagian yang terkeluar sikit dari zon selamat (kad ±60px ke kanan, logo di atas).
 
 ## 💡 Idea siri video seterusnya
 
