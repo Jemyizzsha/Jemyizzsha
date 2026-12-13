@@ -1,0 +1,137 @@
+# Caption siap pakai — info sicomel
+
+Satu caption untuk setiap video. Boleh guna untuk Facebook, Instagram, TikTok dan Shorts. Untuk TikTok, guna perenggan pertama dan hashtag sahaja kalau nak lebih pendek.
+
+---
+
+## 01 · Tanda Baby Lapar
+
+```
+Baby menangis baru nak bagi susu? Sebenarnya baby dah bagi "isyarat lapar" lebih awal 👀🍼
+
+3 peringkat tanda lapar:
+🙂 AWAL: mula bergerak, buka mulut, jilat bibir, toleh cari puting
+😟 PERTENGAHAN: menggeliat, hisap tangan, makin gelisah
+😭 LEWAT: menangis kuat, badan tegang, muka merah
+
+💡 Kalau dah sampai tahap menangis, tenangkan baby dulu (dakap, tepuk lembut, skin-to-skin), baru susukan.
+
+Susukan masa tanda awal = baby lebih tenang, menyusu pun lebih senang 💛
+
+Save video ni & share dengan mak ayah baru! 👶
+Follow @infosicomel untuk tips baby setiap hari.
+
+ℹ️ Info umum sahaja. Rujuk doktor atau kaunselor laktasi jika ada kemusykilan.
+
+#infosicomel #tipsbaby #newborn #babylapar #menyusu #penyusuansusuibu #ibumenyusu #mommyrumah #parentingmalaysia #ibubaru
+```
+
+---
+
+## 02 · ABC Tidur Selamat
+
+```
+Baby tidur nyenyak… tapi posisi tidur dia selamat ke? 😴🤔
+
+Ingat ABC tidur selamat:
+🅰️ ALONE: tidur di katil sendiri, sebilik dengan mak ayah (sekurang-kurangnya 6 bulan pertama)
+🅱️ BACK: sentiasa baring terlentang, setiap kali tidur, siang & malam
+©️ COT: tilam rata & padat, cadar ketat. Tak perlu bantal, selimut tebal atau patung
+
+Tips tambahan 💡
+🌡️ Jangan pakai baju terlalu tebal
+🚭 Bilik bebas asap rokok
+🛋️ Elak tidur bersama baby atas sofa
+
+Tidur selamat, mak ayah pun lena 💤
+Save & share dengan kawan yang baru dapat baby! 👶
+Follow @infosicomel untuk tips baby setiap hari.
+
+ℹ️ Info umum sahaja. Rujuk doktor anda jika ada kemusykilan.
+
+#infosicomel #tidurselamat #tipsbaby #newborn #babytidur #safesleep #parentingmalaysia #ibubaru #ayahbaru #mommylife
+```
+
+---
+
+## 03 · 3 Cara Sendawakan Baby
+
+```
+Baby meragam lepas menyusu? Mungkin dia perlukan sendawa! 🍼💨
+
+Cuba 3 posisi ni:
+1️⃣ ATAS BAHU: dukung tegak, dagu atas bahu, sokong kepala & leher, tepuk/usap belakang
+2️⃣ DUDUK ATAS RIBA: condong sikit ke depan, sokong dada & dagu (jangan tekan leher!)
+3️⃣ MENIARAP ATAS RIBA: kepala lebih tinggi sikit dari dada, tepuk lembut belakang
+
+⏰ Bila nak sendawakan?
+• Masa tukar payudara
+• Setiap 60–90 ml kalau minum botol
+• Lepas habis menyusu
+
+Tak keluar sendawa? Tak apa, cuba posisi lain atau sambung menyusu 😊
+Muntah sikit tu biasa. Tapi kalau muntah memancut atau hijau, terus jumpa doktor ⚠️
+
+Posisi mana yang paling menjadi untuk baby korang? Komen bawah 👇
+Follow @infosicomel untuk tips baby setiap hari.
+
+ℹ️ Info umum sahaja. Ikut nasihat doktor atau jururawat anda.
+
+#infosicomel #sendawa #burpbaby #tipsbaby #newborn #babymeragam #menyusu #parentingmalaysia #ibubaru #mommylife
+```
+
+---
+
+## 04 · Cara Mandikan Baby Newborn
+
+```
+Mandikan newborn buat berdebar? Jom ikut langkah mudah ni! 🛁🫧
+
+🧽 Tali pusat belum tanggal? Cukup lap dengan kain lembap, tak perlu rendam.
+📅 Tak perlu mandi setiap hari. 2–3 kali seminggu dah cukup (muka, lipatan leher & kawasan lampin lap setiap hari).
+
+1️⃣ Sedia semua barang dulu: tuala, lampin, baju, sabun bayi lembut. Bilik jangan sejuk
+2️⃣ Air ±5 cm, uji dengan siku. Suam, bukan panas
+3️⃣ Sokong kepala & leher. Lap muka dulu, kemudian badan, kawasan lampin paling akhir
+4️⃣ Terus balut dengan tuala, keringkan celah lipatan kulit
+
+⚠️ Jangan tinggalkan baby seorang diri dalam air, walaupun sekejap!
+🚫 Elak cotton bud dalam telinga & hidung baby
+
+Save untuk rujukan & tag pasangan yang bakal jadi "tukang mandi" 😆
+Follow @infosicomel untuk tips baby setiap hari.
+
+ℹ️ Info umum sahaja. Ikut nasihat doktor atau jururawat yang merawat baby anda.
+
+#infosicomel #mandibaby #newborn #tipsbaby #babybath #penjagaanbayi #parentingmalaysia #ibubaru #ayahbaru #pantang
+```
+
+---
+
+## 05 · Cara Jaga Tali Pusat Baby
+
+```
+Takut nak sentuh tali pusat baby? Sebenarnya mudah je! 😊
+
+Prinsip utama: BERSIH ✨ + KERING ☀️
+
+1️⃣ Cuci tangan dulu sebelum sentuh
+2️⃣ Terkena kencing/najis? Bersihkan dengan air bersih & lap sampai kering
+3️⃣ Lipat lampin di bawah pusat supaya dapat udara
+4️⃣ Jangan letak minyak, serbuk atau ubat lain, kecuali atas nasihat doktor/jururawat
+5️⃣ Biar tanggal sendiri, JANGAN tarik ✋ Biasanya 1–3 minggu. Darah sedikit masa tanggal tu biasa
+
+🚨 Jumpa doktor segera jika:
+🔴 Merah & bengkak sekeliling pusat
+🤢 Keluar nanah atau berbau busuk
+🩸 Darah tak berhenti
+🌡️ Baby demam
+
+Pusat kering, baby selesa 💛
+Save & share dengan mak ayah baru!
+Follow @infosicomel untuk tips baby setiap hari.
+
+ℹ️ Info umum sahaja. Ikut nasihat doktor atau jururawat yang merawat baby anda.
+
+#infosicomel #talipusat #newborn #tipsbaby #penjagaanbayi #babycare #parentingmalaysia #ibubaru #pantang #ibuberpantang
+```
