@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<title>info sicomel — Demam Pada Baby</title>
+<!-- DURATION: 59.2 -->
+<!-- Suara: ElevenLabs (Syalala, eleven_v4), take A. Masa animasi ikut cap masa perkataan dari ElevenLabs.
+     Susun atur ikut zon selamat TikTok: semua isi dalam x 64–940, y 170–1440 (semak: node check-safe.js 07-demam-baby) -->
+<link rel="stylesheet" href="../assets/common.css">
+<link rel="stylesheet" href="../assets/safezone.css">
+<style>
+  .s1 .bg{background:linear-gradient(170deg,#FFE0D6,#FFF8EE 60%,#FFE3EC)}
+  .s2 .bg{background:linear-gradient(170deg,#FFE3E0,#FFF8EE 70%)}
+  .s3 .bg{background:linear-gradient(170deg,#DDF1FB,#FFF8EE 70%)}
+  .s4 .bg{background:linear-gradient(170deg,#FFF0C9,#FFF8EE 70%)}
+  .s6 .bg{background:linear-gradient(170deg,#DDF5EA,#FFF8EE 70%)}
+  .s7 .bg{background:linear-gradient(170deg,#E7E1FF,#FFF8EE 70%)}
+  .s8 .bg{background:linear-gradient(170deg,#FFD8D4,#FFF5EE 70%)}
+  .s9 .bg{background:linear-gradient(170deg,#EFE3FF,#FFE6EF 65%,#FFF4E8)}
+
+  .title{font:700 100px/1.05 Fredoka,"Noto Color Emoji";text-align:center}
+  .title em{font-style:normal;color:#E04848}
+  .sub{font:800 52px/1.25 Nunito,"Noto Color Emoji";text-align:center;margin-top:24px}
+  .heading{margin-top:0;font-size:68px}
+  .cards{margin-top:30px;gap:20px}
+  .card{font-size:44px;padding-top:16px;padding-bottom:16px}
+  .card .ic{width:88px;height:88px;font-size:46px}
+  .card.no{color:#B8322F}
+  .card.no .ic{background:#FFD8D4}
+  .card .ic.ok{background:#DDF5EA}
+
+  /* animasi khas */
+  .rise{transform-origin:50% 100% !important;animation:rise 2.2s cubic-bezier(.3,.7,.3,1) both}
+  @keyframes rise{from{transform:scaleY(.2)}to{transform:scaleY(1)}}
+  .heat{display:inline-block;animation:heat 1.4s ease-in-out infinite}
+  @keyframes heat{0%,100%{transform:translateY(0);opacity:.4}50%{transform:translateY(-18px);opacity:1}}
+  .pulse{animation:pulse 1.2s ease-in-out infinite}
+  @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+
+  /* s1 */
+  .s1 .duo{position:relative;width:560px;height:470px;margin-top:36px}
+  .s1 .babyWrap{position:absolute;left:30px;top:0;width:430px;height:430px;margin:0}
+  .s1 .circle{background:#FFD3C9}
+  .s1 .dt{position:absolute;right:-30px;bottom:0;width:330px;height:121px}
+  .s1 .dt svg,.s3 .dt svg{width:100%;height:100%;display:block}
+  .s1 .hot{position:absolute;left:0;top:10px;font-size:70px}
+
+  /* s2 */
+  .tRow{display:flex;align-items:center;gap:20px;margin-top:30px}
+  .thermo{width:280px;height:525px;flex:none}
+  .thermo svg{width:100%;height:100%;display:block}
+  .tTxt{display:flex;flex-direction:column;align-items:flex-start;gap:20px}
+  .deg{font:700 150px/1 Fredoka;color:#E04848}
+  .deg small{font-size:60px}
+  .tag{background:#E04848;color:#fff;border-radius:40px;padding:14px 32px;font:700 56px Fredoka}
+  .tTxt .note{font:800 40px/1.2 Nunito;color:#7A6A82}
+
+  /* s3 */
+  .s3 .dt{width:600px;height:220px;margin-top:20px}
+
+  /* s4: jadual umur */
+  .age{width:100%;border-radius:44px;padding:36px 34px;margin-top:40px;color:#fff;box-shadow:0 14px 0 rgba(0,0,0,.1)}
+  .age.red{background:#E04848}
+  .age.orange{background:#F0A021}
+  .age .top{display:flex;align-items:center;justify-content:space-between}
+  .age .who{font:700 58px Fredoka,"Noto Color Emoji"}
+  .age .t{background:#fff;border-radius:30px;padding:6px 24px;font:700 60px Fredoka}
+  .age.red .t{color:#E04848} .age.orange .t{color:#D88A0E}
+  .age .act{margin-top:20px;font:800 48px/1.2 Nunito,"Noto Color Emoji"}
+  .age .act b{display:inline-block;background:rgba(255,255,255,.25);border-radius:20px;padding:2px 14px}
+
+  /* s6 */
+  .s6 .babyWrap{width:360px;height:360px;margin-top:20px}
+  .s6 .circle{background:#CFF1E3}
+
+  /* s7 */
+  .pill{font-size:200px;line-height:1;margin-top:20px}
+  .chips{display:flex;gap:22px;margin-top:30px}
+  .chip{background:#fff;border-radius:40px;padding:16px 34px;font:800 46px Nunito,"Noto Color Emoji";box-shadow:0 8px 20px rgba(120,80,100,.1)}
+
+  /* s8 */
+  .card.warn{background:#FFF0EF;border:4px solid #F0605D;color:#B8322F}
+  .card.warn .ic{background:#FFD8D4}
+  .s8 .heading{color:#D0403D;font-size:62px}
+  .s8 .cards{gap:18px}
+  .s8 .card{font-size:42px;padding-top:12px;padding-bottom:12px}
+
+  /* s9 */
+  .s9 .babyWrap{width:380px;height:380px;margin-top:0}
+  .s9 .circle{background:#FFD6E2}
+  .big{font:700 74px/1.1 Fredoka,"Noto Color Emoji";text-align:center;margin-top:30px}
+  .big b{color:#3FB58A}
+  .s9 .outroLogo{margin-top:26px}
+  .s9 .outroLogo img{width:430px}
+  .cta{margin-top:22px;background:#DC6B8C;color:#fff;border-radius:60px;padding:22px 40px;font:600 40px/1.2 Fredoka,"Noto Color Emoji";text-align:center;box-shadow:0 14px 30px rgba(220,107,140,.35)}
+  .disc{margin-top:22px;font:600 30px/1.35 Nunito;opacity:.6;text-align:center;max-width:780px}
+</style>
+</head>
+<body class="tt">
+<div id="stage">
+  <div class="brand"><img class="ic" src="../assets/logo/icon-round.png"><img class="wm" src="../assets/logo/wordmark.png"></div>
+
+  <!-- [1] 0 – 5.3 -->
+  <section class="scene s1" style="animation-delay:-.6s,5.25s">
+    <div class="bg"></div>
+    <div class="content">
+      <div class="title pop" style="animation-delay:0s">Baby panas<br><em>badan?</em> 🥵</div>
+      <div class="duo">
+        <div class="babyWrap pop" style="animation-delay:.3s">
+          <div class="circle" data-baby='{"eyes":"open","mouth":"wavy","brows":"worried","blush":"red","headAnim":"tilt","suit":"#FFB3A7"}'></div>
+        </div>
+        <div class="hot"><span class="heat">♨️</span></div>
+        <div class="dt pop" style="animation-delay:.8s" data-fn="digitalThermo" data-opt='{"text":"38.5°C"}'></div>
+      </div>
+      <div class="sub up" style="animation-delay:1.52s">Jangan panik! 🙏<br><span style="font-size:44px;color:#7A6A82">Tapi tahu bila perlu jumpa doktor</span></div>
+    </div>
+  </section>
+
+  <!-- [2] 5.3 – 10.8  38°C -->
+  <section class="scene s2" style="animation-delay:5.25s,10.75s">
+    <div class="bg"></div>
+    <div class="content">
+      <div class="heading up" style="animation-delay:5.52s">Bila dikira demam? 🤒</div>
+      <div class="tRow">
+        <div class="thermo pop" style="animation-delay:5.8s" data-fn="thermometer" data-opt='{"riseAt":6.3,"to":38.7}'></div>
+        <div class="tTxt">
+          <div class="deg pop" style="animation-delay:7.84s">38<small>°C</small></div>
+          <div class="tag pop" style="animation-delay:9.68s">ke atas = DEMAM</div>
+          <div class="note up" style="animation-delay:10.0s">Suhu badan baby</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- [3] 10.8 – 16.0  Cara ukur -->
+  <section class="scene s3" style="animation-delay:10.75s,16.0s">
+    <div class="bg"></div>
+    <div class="content">
+      <div class="heading up" style="animation-delay:10.9s">Cara ukur suhu 📏</div>
+      <div class="dt pop" style="animation-delay:11.2s" data-fn="digitalThermo" data-opt='{"text":"37.2°C"}'></div>
+      <div class="cards" style="width:100%">
+        <div class="card left" style="animation-delay:11.2s"><span class="ic ok">✅</span>Termometer digital</div>
+        <div class="card left" style="animation-delay:12.48s"><span class="ic ok">💪</span>Letak bawah ketiak</div>
+        <div class="card no left" style="animation-delay:13.6s"><span class="ic">✋</span>Jangan agak dengan tangan</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- [4] 16.0 – 31.0  Bila jumpa doktor (ikut umur) -->
+  <section class="scene s4" style="animation-delay:16.0s,30.95s">
+    <div class="bg"></div>
+    <div class="content">
+      <div class="heading up" style="animation-delay:16.16s">Bila jumpa doktor? 👩‍⚕️</div>
+      <div class="age red left" style="animation-delay:17.68s">
+        <div class="top"><span class="who">👶 Bawah 3 bulan</span><span class="t pop" style="animation-delay:19.52s">38°C+</span></div>
+        <div class="act up" style="animation-delay:21.88s"><b>TERUS</b> jumpa doktor<br><span class="pulse" style="display:inline-block">⏰ Jangan tunggu!</span></div>
+      </div>
+      <div class="age orange left" style="animation-delay:24.96s">
+        <div class="top"><span class="who">🧒 3–6 bulan</span><span class="t pop" style="animation-delay:28.56s">39°C+</span></div>
+        <div class="act up" style="animation-delay:26.96s">Jumpa doktor 🩺</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- [6] 31.0 – 37.4  Di rumah -->
+  <section class="scene s6" style="animation-delay:30.95s,37.35s">
+    <div class="bg"></div>
+    <div class="content">
+      <div class="heading up" style="animation-delay:31.04s">Jaga di rumah 🏠</div>
+      <div class="babyWrap pop" style="animation-delay:31.3s">
+        <div class="circle bob" data-baby='{"eyes":"open","mouth":"smile","headAnim":"tilt","suit":"#BDEBD6"}'></div>
+      </div>
+      <div class="cards" style="width:100%">
+        <div class="card left" style="animation-delay:31.96s"><span class="ic ok">🍼</span>Susukan lebih kerap</div>
+        <div class="card left" style="animation-delay:33.92s"><span class="ic ok">👕</span>Pakai baju nipis</div>
+        <div class="card no left" style="animation-delay:35.84s"><span class="ic">🧣</span>Jangan balut tebal-tebal</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- [7] 37.4 – 43.5  Ubat -->
+  <section class="scene s7" style="animation-delay:37.35s,43.5s">
+    <div class="bg"></div>
+    <div class="content">
+      <div class="heading up" style="animation-delay:37.44s">Ubat demam? 💊</div>
+      <div class="pill pop" style="animation-delay:37.7s"><span class="bob" style="display:inline-block">💊</span></div>
+      <div class="cards" style="width:100%">
+        <div class="card left" style="animation-delay:39.12s"><span class="ic" style="background:#E4DEFF">👩‍⚕️</span>Ikut nasihat doktor<br>atau ahli farmasi</div>
+      </div>
+      <div class="chips">
+        <span class="chip pop" style="animation-delay:41.92s">🎂 Umur</span>
+        <span class="chip pop" style="animation-delay:42.64s">⚖️ Berat</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- [8] 43.5 – 54.8  Kecemasan -->
+  <section class="scene s8" style="animation-delay:43.5s,54.8s">
+    <div class="bg"></div>
+    <div class="content">
+      <div class="heading pop" style="animation-delay:43.6s">🚑 Terus ke kecemasan jika:</div>
+      <div class="cards" style="width:100%">
+        <div class="card warn left" style="animation-delay:45.84s"><span class="ic">⚡</span>Sawan</div>
+        <div class="card warn left" style="animation-delay:46.76s"><span class="ic">😮‍💨</span>Susah bernafas</div>
+        <div class="card warn left" style="animation-delay:48.08s"><span class="ic">😴</span>Lembik / susah dikejut</div>
+        <div class="card warn left" style="animation-delay:50.48s"><span class="ic">💙</span>Bibir kebiruan</div>
+        <div class="card warn left" style="animation-delay:52.48s"><span class="ic">🔴</span>Ruam tak hilang bila ditekan</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- [9] 54.8 – 59.2  Outro -->
+  <section class="scene s9" style="animation-delay:54.8s,199s">
+    <div class="bg"></div>
+    <div class="content">
+      <div class="babyWrap pop" style="animation-delay:54.9s">
+        <div class="circle bob" data-baby='{"eyes":"happy","mouth":"smile","headAnim":"tilt","suit":"#9ED8F0"}'></div>
+        <div class="deco" style="left:-10px;top:100px"><span class="heartUp" style="display:inline-block;animation-delay:55.3s">💗</span></div>
+        <div class="deco" style="right:0;top:50px"><span class="heartUp" style="display:inline-block;animation-delay:56.1s">💛</span></div>
+      </div>
+      <div class="big up" style="animation-delay:55.1s">Tenang, pantau,<br>baby <b>selamat</b> 💛</div>
+      <div class="outroLogo pop" style="animation-delay:55.4s"><img class="bob" src="../assets/logo/wordmark.png"></div>
+      <div class="cta up" style="animation-delay:55.7s">Follow untuk tips baby setiap hari! 👶</div>
+      <div class="disc up" style="animation-delay:56.2s">Info umum sahaja. Jika ragu-ragu, terus dapatkan rawatan doktor.</div>
+    </div>
+  </section>
+</div>
+
+<script src="../assets/baby.js"></script>
+<script src="../assets/thermo.js"></script>
+<script>
+  document.querySelectorAll('[data-baby]').forEach(el => el.innerHTML = baby(JSON.parse(el.dataset.baby)));
+  document.querySelectorAll('[data-fn]').forEach(el => el.innerHTML = window[el.dataset.fn](el.dataset.opt ? JSON.parse(el.dataset.opt) : undefined));
+  const decoColors = {s1:'#FFB8A8', s2:'#FFADA8', s3:'#A8D8F5', s4:'#FFD27A', s6:'#9FE0C4', s7:'#C9B6F2', s8:'#FFADA8', s9:'#D9C2FF'};
+  for (const [cls, col] of Object.entries(decoColors)) decorate(document.querySelector('.' + cls + ' .bg'), col);
+</script>
+</body>
+</html>

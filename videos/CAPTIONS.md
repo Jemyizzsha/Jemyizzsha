@@ -166,3 +166,37 @@ Follow @infosicomel untuk tips baby setiap hari.
 
 #infosicomel #lampinbaby #cukupsusu #newborn #tipsbaby #penyusuansusuibu #ibumenyusu #parentingmalaysia #ibubaru #pantang
 ```
+
+---
+
+## 07 · Demam Pada Baby: Bila Perlu Jumpa Doktor?
+
+```
+Baby panas badan? Jangan panik, tapi kena tahu bila perlu jumpa doktor 🌡️
+
+🤒 Demam = suhu 38°C ke atas
+📏 Ukur dengan termometer digital bawah ketiak. Jangan agak dengan tangan je
+
+👩‍⚕️ Bila jumpa doktor?
+🔴 Bawah 3 bulan + 38°C ke atas → TERUS jumpa doktor, jangan tunggu!
+🟠 3–6 bulan + 39°C ke atas → jumpa doktor
+
+🏠 Jaga di rumah:
+🍼 Susukan lebih kerap
+👕 Pakai baju nipis, jangan balut tebal-tebal
+💊 Ubat demam ikut nasihat doktor atau ahli farmasi (ikut umur & berat baby)
+
+🚑 Terus ke kecemasan jika baby:
+• Sawan
+• Susah bernafas
+• Lembik / susah dikejut
+• Bibir kebiruan
+• Ada ruam yang tak hilang bila ditekan
+
+Save & share dengan mak ayah baru! 👶
+Follow @infosicomel untuk tips baby setiap hari.
+
+ℹ️ Info umum sahaja. Jika ragu-ragu, terus dapatkan rawatan doktor.
+
+#infosicomel #demambaby #babydemam #newborn #tipsbaby #kesihatanbayi #parentingmalaysia #ibubaru #ayahbaru #mommylife
+```
