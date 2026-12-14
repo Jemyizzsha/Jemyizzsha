@@ -200,3 +200,38 @@ Follow @infosicomel untuk tips baby setiap hari.
 
 #infosicomel #demambaby #babydemam #newborn #tipsbaby #kesihatanbayi #parentingmalaysia #ibubaru #ayahbaru #mommylife
 ```
+
+---
+
+## 08 · Tummy Time: Kenapa Penting & Cara Mula
+
+```
+Baby tak suka meniarap? Jom kenali TUMMY TIME! 🐢
+
+Tummy time = masa baby meniarap, semasa dia 👀 berjaga dan 👩 diawasi.
+
+Kenapa penting? 🤔
+💪 Kuatkan otot leher, bahu & belakang
+🙆 Bantu elak kepala leper
+🔄 Sedia untuk berguling & merangkak
+
+⏱️ Berapa lama?
+• Boleh mula sejak minggu pertama
+• Mula 2–3 minit, beberapa kali sehari
+• Tambah sikit demi sikit sampai ±30 minit sehari
+
+👍 Cara mudah:
+🤱 Atas dada mak ayah · 🦵 atas riba · 🧺 atas tikar rata
+👀 Turun ke paras mata baby, guna mainan atau cermin 🪞
+✨ Pilih masa baby segar, jangan terus lepas menyusu
+
+⚠️ Ingat: tummy time hanya bila baby berjaga & diawasi. Mengantuk? Tidur terlentang 😴
+Baby menangis? Tak apa, berhenti dulu & cuba lagi nanti 💛
+
+Save & share dengan mak ayah baru! 👶
+Follow @infosicomel untuk tips baby setiap hari.
+
+ℹ️ Info umum sahaja. Rujuk doktor jika ada kebimbangan tentang perkembangan baby.
+
+#infosicomel #tummytime #perkembanganbaby #newborn #tipsbaby #babyplay #parentingmalaysia #ibubaru #ayahbaru #mommylife
+```
