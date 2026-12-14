@@ -235,3 +235,31 @@ Follow @infosicomel untuk tips baby setiap hari.
 
 #infosicomel #tummytime #perkembanganbaby #newborn #tipsbaby #babyplay #parentingmalaysia #ibubaru #ayahbaru #mommylife
 ```
+
+---
+
+## 09 · Baby Menangis? Senarai Semak 6 Perkara
+
+```
+Baby menangis tak berhenti? 😭 Jangan panik, jom semak satu-satu ✅
+
+📋 Senarai semak:
+1️⃣ 🍼 Lapar? → Cuba susukan (lagi-lagi kalau hisap tangan / cari puting)
+2️⃣ 🧷 Lampin basah atau kotor? → Tukar lampin
+3️⃣ 🌡️ Panas atau sejuk? → Rasa tengkuk / dada baby, bukan tangan & kaki
+4️⃣ 💨 Perut berangin? → Cuba sendawakan
+5️⃣ 😴 Penat / terlalu banyak rangsangan? → Bawa ke bilik tenang & malap
+6️⃣ 🤗 Nak didukung? → Dakap, ayun perlahan, bunyi "shhh…"
+
+😮‍💨 Mak ayah rasa tertekan? Letak baby terlentang di katil yang selamat & ambil rehat sekejap.
+❌ JANGAN sesekali goncang baby.
+
+🩺 Jumpa doktor jika tangisan lain dari biasa, baby demam, tak mahu menyusu, atau tak boleh ditenangkan langsung.
+
+Save untuk waktu "kecemasan" tengah malam 🌙 & share dengan pasangan!
+Follow @infosicomel untuk tips baby setiap hari.
+
+ℹ️ Info umum sahaja. Jika risau, terus dapatkan nasihat doktor.
+
+#infosicomel #babymenangis #babymeragam #newborn #tipsbaby #parentingmalaysia #ibubaru #ayahbaru #mommylife #pantang
+```
