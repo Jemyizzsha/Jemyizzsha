@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<title>info sicomel — Cara-cara Pujuk Baby Menangis</title>
+<!-- DURATION: 71.5 -->
+<!-- Suara: ElevenLabs (Syalala, eleven_v4), take A. Masa animasi ikut cap masa perkataan dari ElevenLabs.
+     Susun atur ikut zon selamat TikTok: semua isi dalam x 64–940, y 170–1440 (semak: node check-safe.js 12-pujuk-baby) -->
+<link rel="stylesheet" href="../assets/common.css">
+<link rel="stylesheet" href="../assets/safezone.css">
+<style>
+  .s1 .bg{background:linear-gradient(170deg,#FFE0E6,#FFF8EE 60%,#FFE3EC)}
+  .s2 .bg{background:linear-gradient(170deg,#FFE1EA,#FFF8EE 70%)}
+  .s3 .bg{background:linear-gradient(170deg,#DDF1FB,#FFF8EE 70%)}
+  .s4 .bg{background:linear-gradient(170deg,#E9E1FF,#FFF8EE 70%)}
+  .s5 .bg{background:linear-gradient(170deg,#DDF5EA,#FFF8EE 70%)}
+  .s6 .bg{background:linear-gradient(170deg,#FFF0C9,#FFF8EE 70%)}
+  .s7 .bg{background:linear-gradient(170deg,#DDF1FB,#FFF8EE 60%,#FFE6EF)}
+  .s8 .bg{background:linear-gradient(170deg,#FFF0C9,#FFF8EE 60%,#FFE3EC)}
+  .s9 .bg{background:linear-gradient(170deg,#FFD8D4,#FFF5EE 70%)}
+  .s10 .bg{background:linear-gradient(170deg,#EFE3FF,#FFE6EF 65%,#FFF4E8)}
+
+  .title{font:700 90px/1.05 Fredoka,"Noto Color Emoji";text-align:center}
+  .title em{font-style:normal;color:#E2728F}
+  .sub{font:800 52px/1.25 Nunito,"Noto Color Emoji";text-align:center;margin-top:22px}
+  .heading{margin-top:0;font-size:66px}
+
+  /* animasi */
+  .pat{animation:pat .9s ease-in-out infinite}
+  @keyframes pat{0%,100%{transform:translate(0,0)}50%{transform:translate(6px,-12px)}}
+  .tapFx{animation:tapFx .9s ease-in-out infinite}
+  @keyframes tapFx{0%,100%{opacity:.2}50%{opacity:1}}
+  .wave{animation:wave 1.2s ease-in-out infinite}
+  .wave.w2{animation-delay:-.8s}.wave.w3{animation-delay:-.4s}
+  @keyframes wave{0%,100%{opacity:.2}50%{opacity:1}}
+  .rock{animation:rock 2.2s ease-in-out infinite;transform-origin:50% 8%}
+  @keyframes rock{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
+  .pulse{animation:pulse 1.2s ease-in-out infinite}
+  @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+
+  /* s1 */
+  .s1 .babyWrap{width:440px;height:440px;margin-top:30px}
+  .s1 .circle{background:#FFD3DC}
+  .s1 .w1{position:absolute;left:-70px;top:-10px}
+  .s1 .w2{position:absolute;right:-40px;top:130px;font-size:70px}
+  .done{display:flex;gap:18px;margin-top:30px;flex-wrap:wrap;justify-content:center}
+  .done .pill{background:#fff;border-radius:40px;padding:14px 26px;font:700 42px/1.1 Fredoka,"Noto Color Emoji";box-shadow:0 8px 20px rgba(120,80,100,.1)}
+
+  /* kepala langkah */
+  .step{display:flex;align-items:center;gap:26px;width:100%}
+  .step .num{flex:none;width:128px;height:128px;border-radius:40px;background:#8C6CD6;color:#fff;text-align:center;font:700 76px/1 Fredoka;display:flex;flex-direction:column;justify-content:center;box-shadow:0 10px 0 rgba(0,0,0,.1)}
+  .step .num small{font-size:28px;opacity:.85;margin-top:2px}
+  .step h2{margin:0;font:700 66px/1.08 Fredoka,"Noto Color Emoji";color:#4A3B52}
+  .panel{position:relative;width:100%;background:#fff;border-radius:48px;box-shadow:0 12px 30px rgba(120,80,100,.1);margin-top:28px;display:flex;align-items:center;justify-content:center}
+  .tipc{display:flex;align-items:center;gap:18px;background:#fff;border-radius:34px;padding:18px 24px;font:700 44px/1.15 Fredoka,"Noto Color Emoji";width:100%;margin-top:18px;box-shadow:0 8px 20px rgba(120,80,100,.08)}
+  .tipc .ic{flex:none;width:80px;height:80px;border-radius:50%;display:grid;place-items:center;font-size:46px;background:#E4F7EE}
+  .tipc small{display:block;font:800 30px/1.2 Nunito;color:#7A6A82;margin-top:4px}
+  .warnS{width:100%;margin-top:18px;background:#FFF4D6;border:4px dashed #F2B33D;border-radius:34px;padding:18px 24px;font:800 36px/1.25 Nunito,"Noto Color Emoji";color:#8A6A2A;text-align:center}
+
+  /* s2 */
+  .s2 .num{background:#E2728F}
+  .s2 .panel{height:470px}
+  .s2 .sw{width:330px;height:446px}
+  .hip{position:absolute;right:70px;bottom:60px;background:#3FB58A;color:#fff;border-radius:30px;padding:12px 22px;font:700 36px/1.1 Fredoka,"Noto Color Emoji"}
+  /* s3 */
+  .s3 .num{background:#5AA9E6}
+  .duo{display:flex;gap:28px;width:100%;margin-top:28px}
+  .duo .pn{flex:1;background:#fff;border-radius:44px;box-shadow:0 12px 30px rgba(80,100,140,.12);padding:16px 16px 18px;text-align:center}
+  .duo .pn .im{width:100%;aspect-ratio:1/1}
+  .duo .pn b{display:block;font:700 44px/1.1 Fredoka;margin-top:6px}
+  .sleepBan{margin-top:30px;width:100%;background:#4A6FD6;color:#fff;border-radius:44px;padding:24px 30px;text-align:center;font:700 52px/1.15 Fredoka,"Noto Color Emoji";box-shadow:0 14px 0 rgba(0,0,0,.12)}
+  .sleepBan small{display:block;font:800 34px Nunito;opacity:.9;margin-top:6px}
+  /* s4 */
+  .s4 .panel{height:470px;gap:10px}
+  .s4 .babyWrap{width:360px;height:360px;margin:0}
+  .s4 .circle{background:#E4DEFF}
+  .s4 .wv{width:150px;height:184px}
+  .shh{position:absolute;right:40px;top:34px;background:#8C6CD6;color:#fff;border-radius:40px 40px 40px 8px;padding:14px 28px;font:700 50px/1 Fredoka,"Noto Color Emoji"}
+  .s4 .tipc .ic{background:#EEE8FF}
+  /* s5 */
+  .s5 .num{background:#3FB58A}
+  .s5 .panel{height:500px;overflow:hidden}
+  .s5 .sw{width:330px;height:446px;margin-top:20px}
+  /* s6 */
+  .s6 .num{background:#F2A93B}
+  .suck{display:flex;gap:28px;width:100%;margin-top:30px}
+  .suck .pn{flex:1;background:#fff;border-radius:44px;box-shadow:0 12px 30px rgba(120,80,100,.1);padding:30px 16px 28px;text-align:center}
+  .suck .pn .e{display:block;font:190px/1 "Noto Color Emoji";height:230px;display:grid;place-items:center}
+  .suck .pn .pc{width:220px;height:220px;margin:5px auto}
+  .suck .pn b{display:block;font:700 50px/1.1 Fredoka;margin-top:12px}
+  .suck .pn small{display:block;font:800 28px/1.25 Nunito;color:#7A6A82;margin-top:8px}
+  .s6 .babyWrap{width:300px;height:300px;margin-top:34px}
+  .s6 .circle{background:#FFE6B8}
+  /* s7 */
+  .tiles{display:grid;grid-template-columns:1fr 1fr;gap:26px;width:100%;margin-top:40px}
+  .tile{background:#fff;border-radius:44px;padding:34px 16px 30px;text-align:center;box-shadow:0 10px 26px rgba(120,80,100,.1);font:700 46px/1.15 Fredoka}
+  .tile .e{display:block;font:120px/1.1 "Noto Color Emoji";margin-bottom:12px}
+  /* s8 */
+  .one{font:700 76px/1.1 Fredoka,"Noto Color Emoji";text-align:center}
+  .one b{color:#3FB58A}
+  .s8 .babyWrap{width:400px;height:400px;margin-top:30px}
+  .s8 .circle{background:#FFE6B8}
+  .calm{margin-top:30px;font:700 84px/1 Fredoka,"Noto Color Emoji";color:#E2728F;text-align:center}
+  .s8 .sub{margin-top:22px}
+  /* s9 */
+  .s9 .babyWrap{width:300px;height:300px;margin-top:20px}
+  .s9 .circle{background:#D8E6FF}
+  .cards{margin-top:26px;gap:20px}
+  .card{font-size:46px;padding-top:18px;padding-bottom:18px}
+  .card .ic{width:90px;height:90px;font-size:48px}
+  .ban{margin-top:30px;width:100%;background:#E04848;color:#fff;border-radius:44px;padding:26px 30px;text-align:center;font:700 58px/1.1 Fredoka,"Noto Color Emoji";box-shadow:0 14px 0 rgba(0,0,0,.12)}
+  .ban small{display:block;font:800 34px Nunito;opacity:.9;margin-top:6px}
+  /* s10 */
+  .s10 .babyWrap{width:380px;height:380px;margin-top:0}
+  .s10 .circle{background:#FFD6E2}
+  .big{font:700 70px/1.1 Fredoka,"Noto Color Emoji";text-align:center;margin-top:30px}
+  .big b{color:#E2728F}
+  .s10 .outroLogo{margin-top:26px}
+  .s10 .outroLogo img{width:430px}
+  .cta{margin-top:22px;background:#DC6B8C;color:#fff;border-radius:60px;padding:22px 40px;font:600 40px/1.2 Fredoka,"Noto Color Emoji";text-align:center;box-shadow:0 14px 30px rgba(220,107,140,.35)}
+  .disc{margin-top:22px;font:600 30px/1.35 Nunito;opacity:.6;text-align:center;max-width:800px}
+</style>
+</head>
+<body class="tt">
+<div id="stage">
+  <div class="brand"><img class="ic" src="../assets/logo/icon-round.png"><img class="wm" src="../assets/logo/wordmark.png"></div>
+
+  <!-- [1] 0 – 8.0 -->
+  <section class="scene s1" style="animation-delay:-.6s,8.0s">
+    <div class="bg"></div>
+    <div class="content">
+      <div class="title pop" style="animation-delay:0s">Baby menangis<br><em>tak berhenti?</em> 😭</div>
+      <div class="babyWrap pop" style="animation-delay:.3s">
+        <div class="circle" data-baby='{"eyes":"cry","mouth":"cry","tears":true,"blush":"red","headAnim":"shake","suit":"#FFB3C6"}'></div>
+        <span class="waa w1" style="display:inline-block">WAAA!</span>
+        <span class="waa w2" style="display:inline-block;animation-delay:-.35s">😫</span>
+      </div>
+      <div class="done">
+        <div class="pill pop" style="animation-delay:2.16s">🍼 Dah susukan ✅</div>
+        <div class="pill pop" style="animation-delay:3.32s">🧷 Dah tukar lampin ✅</div>
+      </div>
+      <div class="sub up" style="animation-delay:6.0s;color:#8C6CD6">Jom cuba cara pujuk! 🤗</div>
+    </div>
+  </section>
+
+  <!-- [2] 8.0 – 15.4  Bedung -->
+  <section class="scene s2" style="animation-delay:8.0s,15.4s">
+    <div class="bg"></div>
+    <div class="content">
+      <div class="step"><div class="num pop" style="animation-delay:8.24s">1<small>/5</small></div><h2 class="up" style="animation-delay:9.12s">Bedung 🧣</h2></div>
+      <div class="panel pop" style="animation-delay:9.2s">
+        <div class="sw" data-swaddle='{"eyes":"closed"}'></div>
+        <div class="hip pop" style="animation-delay:12.8s">↔ pinggul longgar</div>
+      </div>
+      <div class="tipc left" style="animation-delay:10.08s"><span class="ic">✅</span>Balut dengan kemas</div>
+      <div class="tipc left" style="animation-delay:12.8s"><span class="ic">🦵</span><div>Pinggul longgar<small>kaki boleh bergerak</small></div></div>
+      <div class="warnS up" style="animation-delay:14.0s">⚠️ Berhenti bedung bila baby mula boleh berguling</div>
+    </div>
+  </section>
+
+  <!-- [3] 15.4 – 25.15  Dukung mengiring / meniarap -->
+  <section class="scene s3" style="animation-delay:15.4s,25.15s">
+    <div class="bg"></div>
+    <div class="content">
+      <div class="step"><div class="num pop" style="animation-delay:15.6s">2<small>/5</small></div><h2 class="up" style="animation-delay:16.48s">Dukung mengiring / meniarap</h2></div>
+      <div class="duo">
+        <div class="pn pop" style="animation-delay:19.6s"><div class="im" data-pose="shoulder"></div><b>Di bahu</b></div>
+        <div class="pn pop" style="animation-delay:20.8s"><div class="im" data-pose="tummy"></div><b>Atas riba</b></div>
+      </div>
+      <div class="sleepBan pop" style="animation-delay:21.68s"><div class="pulse">😴 Nak tidurkan?</div><small class="up" style="animation-delay:23.44s;display:block;font-size:44px;opacity:1">Sentiasa letak TERLENTANG ⬆️</small></div>
+    </div>
+  </section>
+
+  <!-- [4] 25.15 – 32.95  Bunyi shhh -->
+  <section class="scene s4" style="animation-delay:25.15s,32.95s">
+    <div class="bg"></div>
+    <div class="content">
+      <div class="step"><div class="num pop" style="animation-delay:25.36s">3<small>/5</small></div><h2 class="up" style="animation-delay:26.2s">Bunyi “shhh…” 🤫</h2></div>
+      <div class="panel pop" style="animation-delay:26.4s">
+        <div class="babyWrap"><div class="circle" data-baby='{"eyes":"closed","mouth":"smile","suit":"#C9B6F2"}'></div></div>
+        <div class="wv pop" style="animation-delay:26.88s" data-waves></div>
+        <div class="shh pop" style="animation-delay:26.88s">Shhh…</div>
+      </div>
+      <div class="tipc left" style="animation-delay:29.44s"><span class="ic">👂</span>Dekat telinga baby</div>
+      <div class="tipc left" style="animation-delay:31.64s"><span class="ic">🔊</span>Atau pasang white noise</div>
+    </div>
+  </section>
+
+  <!-- [5] 32.95 – 39.4  Ayun perlahan -->
+  <section class="scene s5" style="animation-delay:32.95s,39.4s">
+    <div class="bg"></div>
+    <div class="content">
+      <div class="step"><div class="num pop" style="animation-delay:33.04s">4<small>/5</small></div><h2 class="up" style="animation-delay:33.88s">Ayun perlahan 🌙</h2></div>
+      <div class="panel pop" style="animation-delay:34.0s">
+        <div class="sw rock" data-swaddle='{"eyes":"happy","wrap":"#BFEBD8","fold":"#7FCBA9"}'></div>
+      </div>
+      <div class="tipc left" style="animation-delay:35.2s"><span class="ic">🤏</span>Hayunan kecil & lembut</div>
+      <div class="tipc left" style="animation-delay:37.28s"><span class="ic">🖐️</span>Sokong kepala & leher</div>
+    </div>
+  </section>
+
+  <!-- [6] 39.4 – 44.6  Menghisap -->
+  <section class="scene s6" style="animation-delay:39.4s,44.6s">
+    <div class="bg"></div>
+    <div class="content">
+      <div class="step"><div class="num pop" style="animation-delay:39.6s">5<small>/5</small></div><h2 class="up" style="animation-delay:40.48s">Menghisap 😌</h2></div>
+      <div class="suck">
+        <div class="pn pop" style="animation-delay:42.08s"><span class="e">🤱</span><b>Susukan</b></div>
+        <div class="pn pop" style="animation-delay:43.52s"><div class="pc" data-paci></div><b>Puting tiruan</b><small>baby menyusu badan: bila penyusuan dah stabil</small></div>
+      </div>
+      <div class="babyWrap pop" style="animation-delay:40.6s"><div class="circle" data-baby='{"eyes":"happy","mouth":"o","headAnim":"tilt","suit":"#FFC56E"}'></div></div>
+    </div>
+  </section>
+
+  <!-- [7] 44.6 – 52.8  Cara lain -->
+  <section class="scene s7" style="animation-delay:44.6s,52.8s">
+    <div class="bg"></div>
+    <div class="content">
+      <div class="heading up" style="animation-delay:44.8s">Boleh juga cuba 💡</div>
+      <div class="tiles">
+        <div class="tile pop" style="animation-delay:45.8s"><span class="e">🫂</span>Kulit ke kulit</div>
+        <div class="tile pop" style="animation-delay:47.52s"><span class="e">🤲</span>Urut perut perlahan</div>
+        <div class="tile pop" style="animation-delay:49.12s"><span class="e">🛁</span>Mandi air suam</div>
+        <div class="tile pop" style="animation-delay:50.88s"><span class="e">🌳</span>Ambil angin di luar</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- [8] 52.8 – 59.35  Bertenang -->
+  <section class="scene s8" style="animation-delay:52.8s,59.35s">
+    <div class="bg"></div>
+    <div class="content">
+      <div class="one up" style="animation-delay:52.96s">Cuba <b>1 cara</b><br>pada <b>1 masa</b> ☝️</div>
+      <div class="babyWrap pop" style="animation-delay:55.0s">
+        <div class="circle bob" data-baby='{"eyes":"happy","mouth":"smile","headAnim":"tilt","suit":"#FFC56E"}'></div>
+        <div class="deco" style="left:-10px;top:90px"><span class="heartUp" style="display:inline-block;animation-delay:55.9s">💛</span></div>
+      </div>
+      <div class="calm pop" style="animation-delay:55.84s">Bertenang 💛</div>
+      <div class="sub up" style="animation-delay:57.04s">Baby boleh rasa<br>kalau kita tenang 😌</div>
+    </div>
+  </section>
+
+  <!-- [9] 59.35 – 66.95  Tertekan -->
+  <section class="scene s9" style="animation-delay:59.35s,66.95s">
+    <div class="bg"></div>
+    <div class="content">
+      <div class="heading up" style="animation-delay:59.52s">Rasa tertekan? 😮‍💨</div>
+      <div class="babyWrap pop" style="animation-delay:61.08s">
+        <div class="circle" data-baby='{"eyes":"closed","mouth":"smile","suit":"#9ED8F0"}'></div>
+      </div>
+      <div class="cards" style="width:100%">
+        <div class="card left" style="animation-delay:61.08s"><span class="ic" style="background:#D4ECFA">🛏️</span>Letak baby terlentang di tempat selamat</div>
+        <div class="card left" style="animation-delay:63.44s"><span class="ic" style="background:#FFE6B8">☕</span>Rehat sekejap</div>
+      </div>
+      <div class="ban pop" style="animation-delay:64.72s"><div class="pulse">❌ JANGAN goncang baby!</div><small>Walaupun sekejap, walaupun perlahan</small></div>
+    </div>
+  </section>
+
+  <!-- [10] 66.95 – 71.5  Outro -->
+  <section class="scene s10" style="animation-delay:66.95s,199s">
+    <div class="bg"></div>
+    <div class="content">
+      <div class="babyWrap pop" style="animation-delay:67.05s">
+        <div class="circle bob" data-baby='{"eyes":"closed","mouth":"smile","headAnim":"tilt","suit":"#FFB3C6"}'></div>
+        <div class="deco" style="left:-10px;top:100px"><span class="heartUp" style="display:inline-block;animation-delay:67.4s">💤</span></div>
+        <div class="deco" style="right:0;top:50px"><span class="heartUp" style="display:inline-block;animation-delay:68.2s">💗</span></div>
+      </div>
+      <div class="big up" style="animation-delay:67.2s">Baby tenang,<br>mak ayah pun <b>tenang</b> 💛</div>
+      <div class="outroLogo pop" style="animation-delay:67.5s"><img class="bob" src="../assets/logo/wordmark.png"></div>
+      <div class="cta up" style="animation-delay:67.8s">Follow untuk tips baby setiap hari! 👶</div>
+      <div class="disc up" style="animation-delay:68.3s">Info umum sahaja. Jika baby menangis luar biasa, demam atau tak boleh ditenangkan, dapatkan nasihat doktor.</div>
+    </div>
+  </section>
+</div>
+
+<script src="../assets/baby.js"></script>
+<script src="../assets/people.js"></script>
+<script src="../assets/soothe.js"></script>
+<script>
+  document.querySelectorAll('[data-baby]').forEach(el => el.innerHTML = baby(JSON.parse(el.dataset.baby)));
+  document.querySelectorAll('[data-swaddle]').forEach(el => el.innerHTML = swaddledBaby(JSON.parse(el.dataset.swaddle)));
+  document.querySelectorAll('[data-waves]').forEach(el => el.innerHTML = soundWaves());
+  document.querySelectorAll('[data-paci]').forEach(el => el.innerHTML = pacifier());
+  document.querySelectorAll('[data-pose]').forEach(el => el.innerHTML = el.dataset.pose === 'shoulder' ? poseShoulder() : poseTummy());
+  const decoColors = {s1:'#FFB3C6', s2:'#FFB3C6', s3:'#A8D8F5', s4:'#C9B8FF', s5:'#9FE0C4', s6:'#FFD27A', s7:'#A8D8F5', s8:'#FFD27A', s9:'#FFADA8', s10:'#D9C2FF'};
+  for (const [cls, col] of Object.entries(decoColors)) decorate(document.querySelector('.' + cls + ' .bg'), col);
+</script>
+</body>
+</html>

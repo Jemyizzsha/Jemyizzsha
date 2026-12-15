@@ -17,6 +17,7 @@ Video tips penjagaan baby dalam bentuk animasi, format **menegak 1080×1920 (9:1
 | 09 | Baby menangis? Senarai semak 6 perkara (ElevenLabs, zon selamat TikTok) | 58 saat | `output/09-baby-menangis.mp4` |
 | 10 | Perkembangan baby 0–12 bulan (ElevenLabs, zon selamat TikTok) | 65 saat | `output/10-perkembangan-baby.mp4` |
 | 11 | Mula makanan pejal: tanda baby dah sedia (ElevenLabs, zon selamat TikTok) | 63 saat | `output/11-mpasi.mp4` |
+| 12 | Cara-cara pujuk baby menangis (ElevenLabs, zon selamat TikTok) | 72 saat | `output/12-pujuk-baby.mp4` |
 
 ## Cara ia dibina
 
@@ -30,6 +31,7 @@ videos/
 │   ├── people.js       ← ilustrasi mak + baby (posisi sendawa: bahu, riba, meniarap)
 │   ├── bath.js         ← ilustrasi mandi (tab, span, bakul, tuala, cotton bud)
 │   ├── food.js         ← mangkuk bubur & sudu (video 11)
+│   ├── soothe.js       ← baby berbedung, puting tiruan, gelombang bunyi (video 12)
 │   └── fonts/          ← Fredoka & Nunito (lesen OFL, bebas digunakan)
 ├── 01-tanda-baby-lapar/
 │   ├── index.html      ← skrip & susunan babak video

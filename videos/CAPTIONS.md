@@ -321,3 +321,29 @@ Follow @infosicomel untuk tips baby setiap hari.
 
 #infosicomel #makananpejal #mpasi #babyfood #tipsbaby #6bulan #parentingmalaysia #ibubaru #ayahbaru #mommylife
 ```
+
+## 12 · Cara-cara Pujuk Baby Menangis
+
+```
+Dah susukan ✅ dah tukar lampin ✅ tapi baby masih meragam? 😭 Jom cuba 5 cara pujuk ni 🤗
+
+1️⃣ Bedung: balut kemas, tapi pinggul longgar supaya kaki boleh bergerak (berhenti bedung bila baby mula boleh berguling)
+2️⃣ Dukung mengiring / meniarap: di bahu atau atas riba. Bila nak tidurkan, SENTIASA letak terlentang 😴
+3️⃣ Bunyi "shhh…": dekat telinga baby, atau pasang white noise 🔊
+4️⃣ Ayun perlahan: hayunan kecil & lembut, sokong kepala dan leher
+5️⃣ Menghisap: susukan, atau bagi puting tiruan
+
+💡 Boleh juga cuba: kulit ke kulit 🫂 urut perut perlahan 🤲 mandi air suam 🛁 ambil angin di luar 🌳
+
+☝️ Cuba satu cara pada satu masa, dan bertenang. Baby boleh rasa kalau kita tenang 💛
+
+😮‍💨 Rasa tertekan? Letak baby terlentang di tempat selamat & rehat sekejap.
+❌ JANGAN sesekali goncang baby.
+
+Cara mana paling menjadi untuk baby korang? Komen bawah 👇
+Follow @infosicomel untuk tips baby setiap hari.
+
+ℹ️ Info umum sahaja. Jika baby menangis luar biasa, demam atau tak boleh ditenangkan, dapatkan nasihat doktor.
+
+#infosicomel #babymenangis #pujukbaby #babymeragam #tipsbaby #newborn #parentingmalaysia #ibubaru #ayahbaru #mommylife
+```
