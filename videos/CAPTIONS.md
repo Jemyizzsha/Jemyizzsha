@@ -291,3 +291,33 @@ Follow @infosicomel untuk tips baby setiap hari.
 
 #infosicomel #perkembanganbaby #milestonebaby #tumbesaran #tipsbaby #newborn #parentingmalaysia #ibubaru #ayahbaru #mommylife
 ```
+
+## 11 · Mula Makanan Pejal: Tanda Baby Dah Sedia
+
+```
+Baby dah 6 bulan? 🎂 Masa mula makanan pejal! Tapi macam mana nak tahu baby dah sedia? 🥣
+
+✅ 3 tanda baby dah sedia:
+1️⃣ Boleh duduk dengan sedikit sokongan & kawal kepala dengan baik
+2️⃣ Minat dengan makanan: pandang, capai, buka mulut bila sudu dekat
+3️⃣ Boleh telan, tak tolak keluar makanan dengan lidah
+
+🥄 Cara mula:
+• 1–2 sudu kecil makanan yang dilumatkan
+• Pilih makanan kaya zat besi: bubur nasi dengan ayam, ikan atau daging 🍚🐔🐟🥩
+• Satu makanan baru pada satu masa, tunggu 2–3 hari & perhati tanda alahan
+
+❌ Elakkan:
+🍯 Madu sebelum umur 1 tahun
+🧂 Tambah garam & gula
+✂️ Potong kecil makanan yang boleh buat tercekik
+
+🍼 Susu ibu / formula masih makanan utama sebelum 1 tahun. Pastikan baby duduk tegak & sentiasa diawasi masa makan.
+
+Makanan pertama baby korang apa? Komen bawah 👇
+Follow @infosicomel untuk tips baby setiap hari.
+
+ℹ️ Info umum sahaja. Rujuk doktor atau pakar pemakanan jika ada alahan atau kebimbangan.
+
+#infosicomel #makananpejal #mpasi #babyfood #tipsbaby #6bulan #parentingmalaysia #ibubaru #ayahbaru #mommylife
+```

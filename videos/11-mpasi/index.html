@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<title>info sicomel — Mula Makanan Pejal: Tanda Baby Dah Sedia</title>
+<!-- DURATION: 63.3 -->
+<!-- Suara: ElevenLabs (Syalala, eleven_v4), take B. Masa animasi ikut cap masa perkataan dari ElevenLabs.
+     Susun atur ikut zon selamat TikTok: semua isi dalam x 64–940, y 170–1440 (semak: node check-safe.js 11-mpasi) -->
+<link rel="stylesheet" href="../assets/common.css">
+<link rel="stylesheet" href="../assets/safezone.css">
+<style>
+  .s1 .bg{background:linear-gradient(170deg,#FFF0C9,#FFF8EE 60%,#FFE3EC)}
+  .s2 .bg{background:linear-gradient(170deg,#DDF5EA,#FFF8EE 70%)}
+  .s3 .bg{background:linear-gradient(170deg,#FFE6CC,#FFF8EE 70%)}
+  .s4 .bg{background:linear-gradient(170deg,#DDF1FB,#FFF8EE 70%)}
+  .s5 .bg{background:linear-gradient(170deg,#FFD8D4,#FFF5EE 70%)}
+  .s6 .bg{background:linear-gradient(170deg,#E4DEFF,#FFF8EE 70%)}
+  .s7 .bg{background:linear-gradient(170deg,#EFE3FF,#FFE6EF 65%,#FFF4E8)}
+
+  .title{font:700 90px/1.05 Fredoka,"Noto Color Emoji";text-align:center}
+  .title em{font-style:normal;color:#E2728F}
+  .sub{font:800 52px/1.25 Nunito,"Noto Color Emoji";text-align:center;margin-top:22px}
+  .heading{margin-top:0;font-size:66px}
+
+  /* sudu & mangkuk */
+  .spoonWrap{position:absolute;width:250px;height:93px}
+  .feed{animation:feed 1.6s ease-in-out infinite alternate}
+  @keyframes feed{0%{transform:translate(70px,-20px) rotate(-8deg)}100%{transform:translate(0,0) rotate(0)}}
+  .steam{animation:steam 2.2s ease-in-out infinite;opacity:.0}
+  .steam.s2{animation-delay:-.7s}.steam.s3{animation-delay:-1.4s}
+  @keyframes steam{0%{opacity:0;transform:translateY(14px)}40%{opacity:.9}100%{opacity:0;transform:translateY(-16px)}}
+
+  /* s1 */
+  .s1 .babyWrap{width:460px;height:460px;margin-top:30px}
+  .s1 .circle{background:#FFE1A8}
+  .s1 .spoonWrap{right:-125px;top:250px}
+  .s1 .badge6{position:absolute;left:-40px;top:10px;background:#E2728F;color:#fff;border-radius:50%;width:150px;height:150px;display:grid;place-items:center;text-align:center;font:700 56px/0.9 Fredoka;box-shadow:0 10px 0 rgba(0,0,0,.1)}
+  .s1 .badge6 small{display:block;font-size:30px}
+
+  /* senarai semak */
+  .top{display:flex;align-items:center;gap:26px;width:100%}
+  .top .babyWrap{flex:none;width:210px;height:210px;margin:0}
+  .top .heading{text-align:left;font-size:62px;line-height:1.1}
+  .list{width:100%;margin-top:30px;display:flex;flex-direction:column;gap:22px}
+  .ci{display:flex;align-items:center;gap:22px;background:#fff;border-radius:40px;padding:20px 24px 20px 20px;box-shadow:0 10px 26px rgba(120,80,100,.1)}
+  .ci .n{flex:none;width:118px;height:118px;border-radius:50%;display:grid;place-items:center;font-size:66px;position:relative}
+  .ci .n i{position:absolute;left:-8px;top:-8px;width:46px;height:46px;border-radius:50%;background:#4A3B52;color:#fff;font:700 30px/46px Fredoka;text-align:center;font-style:normal}
+  .ci .tx{flex:1;min-width:0}
+  .ci b{display:block;font:700 50px/1.1 Fredoka,"Noto Color Emoji"}
+  .ci span{display:block;margin-top:6px;font:800 36px/1.2 Nunito,"Noto Color Emoji";color:#3FB58A}
+  .ci .tick{flex:none;width:70px;height:70px;border-radius:20px;border:5px solid #BFE6D3;display:grid;place-items:center;font-size:46px}
+  .ci .tick em{font-style:normal}
+
+  /* s3 */
+  .bowlRow{position:relative;width:420px;height:322px;margin-top:20px}
+  .bowlRow .bw{position:absolute;left:0;top:0;width:420px;height:322px}
+  .bowlRow .spoonWrap{right:-148px;top:40px}
+  .pills{display:flex;gap:18px;margin-top:22px;flex-wrap:wrap;justify-content:center}
+  .pill{background:#fff;border-radius:40px;padding:16px 28px;font:700 44px/1.1 Fredoka,"Noto Color Emoji";box-shadow:0 8px 20px rgba(120,80,100,.1)}
+  .pill.o{background:#F6B26B;color:#fff}
+  .iron{margin-top:30px;font:700 52px/1.1 Fredoka,"Noto Color Emoji";color:#C0392B;text-align:center}
+  .tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;width:100%;margin-top:20px}
+  .tile{background:#fff;border-radius:32px;padding:16px 6px 14px;text-align:center;box-shadow:0 8px 20px rgba(120,80,100,.1);font:800 32px/1.1 Nunito}
+  .tile .e{display:block;font:80px/1.1 "Noto Color Emoji";margin-bottom:6px}
+
+  /* s4 */
+  .s4 .heading{font-size:64px;text-align:center}
+  .cal{display:flex;gap:22px;margin-top:40px;align-items:flex-end}
+  .day{width:200px;background:#fff;border-radius:30px;overflow:hidden;box-shadow:0 10px 24px rgba(80,100,140,.14);text-align:center}
+  .day .h{background:#5AA9E6;color:#fff;font:700 40px/1 Fredoka;padding:16px 0}
+  .day .b{font:96px/1 "Noto Color Emoji";padding:26px 0 22px}
+  .day .eye{display:block;font:800 30px Nunito;color:#7A6A82;padding-bottom:16px}
+  .arrowNew{margin-top:34px;font:700 50px/1.2 Fredoka,"Noto Color Emoji";text-align:center}
+  .arrowNew b{color:#3FB58A}
+  .watch{margin-top:34px;width:100%;background:#FFF4D6;border:4px dashed #F2B33D;border-radius:40px;padding:24px 28px;text-align:center}
+  .watch b{display:block;font:700 54px/1.1 Fredoka,"Noto Color Emoji"}
+  .watch span{display:block;margin-top:10px;font:800 36px/1.25 Nunito,"Noto Color Emoji";color:#8A6A2A}
+
+  /* s5 */
+  .card.warn{background:#FFF0EF;border:4px solid #F0605D;color:#B8322F}
+  .card.warn .ic{background:#FFD8D4}
+  .card small{display:block;font:800 32px/1.2 Nunito;color:#7A6A82;margin-top:4px}
+  .s5 .heading{color:#D0403D;font-size:76px}
+  .s5 .cards{gap:26px;margin-top:44px}
+  .s5 .card{font-size:48px;padding-top:24px;padding-bottom:24px}
+  .s5 .card .ic{width:100px;height:100px;font-size:56px}
+
+  /* s6 */
+  .milk{display:flex;align-items:center;gap:26px;width:100%;background:#fff;border-radius:44px;padding:26px 30px;box-shadow:0 10px 26px rgba(120,80,100,.1)}
+  .milk .e{flex:none;font:120px/1 "Noto Color Emoji"}
+  .milk b{display:block;font:700 56px/1.1 Fredoka}
+  .milk b em{font-style:normal;color:#8C6CD6}
+  .milk span{display:block;margin-top:8px;font:800 38px/1.2 Nunito;color:#7A6A82}
+  .s6 .babyWrap{width:330px;height:330px;margin-top:30px}
+  .s6 .circle{background:#DCD2FF}
+  .s6 .cards{margin-top:28px;gap:20px}
+  .s6 .card{font-size:48px}
+
+  /* s7 */
+  .s7 .babyWrap{width:380px;height:380px;margin-top:0}
+  .s7 .circle{background:#FFD6E2}
+  .big{font:700 74px/1.1 Fredoka,"Noto Color Emoji";text-align:center;margin-top:30px}
+  .big b{color:#E2728F}
+  .s7 .outroLogo{margin-top:26px}
+  .s7 .outroLogo img{width:430px}
+  .cta{margin-top:22px;background:#DC6B8C;color:#fff;border-radius:60px;padding:22px 40px;font:600 40px/1.2 Fredoka,"Noto Color Emoji";text-align:center;box-shadow:0 14px 30px rgba(220,107,140,.35)}
+  .disc{margin-top:22px;font:600 30px/1.35 Nunito;opacity:.6;text-align:center;max-width:780px}
+</style>
+</head>
+<body class="tt">
+<div id="stage">
+  <div class="brand"><img class="ic" src="../assets/logo/icon-round.png"><img class="wm" src="../assets/logo/wordmark.png"></div>
+
+  <!-- [1] 0 – 6.95 -->
+  <section class="scene s1" style="animation-delay:-.6s,6.95s">
+    <div class="bg"></div>
+    <div class="content">
+      <div class="title pop" style="animation-delay:0s">Baby dah<br><em>6 bulan?</em> 🎂</div>
+      <div class="babyWrap pop" style="animation-delay:.3s">
+        <div class="circle" data-baby='{"eyes":"open","mouth":"o","headAnim":"tilt","suit":"#FFC56E"}'></div>
+        <div class="spoonWrap pop" style="animation-delay:1.6s"><div class="feed" data-spoon></div></div>
+      </div>
+      <div class="sub up" style="animation-delay:1.6s">Masa mula <span style="color:#E08A2E">makanan pejal!</span> 🥣</div>
+      <div class="sub up" style="animation-delay:3.94s;margin-top:10px;color:#8C6CD6">Tapi… dah sedia ke? 🤔</div>
+    </div>
+  </section>
+
+  <!-- [2] 6.95 – 24.05  3 tanda -->
+  <section class="scene s2" style="animation-delay:6.95s,24.05s">
+    <div class="bg"></div>
+    <div class="content">
+      <div class="top">
+        <div class="babyWrap pop" style="animation-delay:7.0s"><div class="circle" style="background:#CFF1E3" data-baby='{"eyes":"happy","mouth":"smile","headAnim":"tilt","suit":"#BDEBD6"}'></div></div>
+        <div class="heading up" style="animation-delay:7.04s">3 tanda baby<br>dah sedia ✅</div>
+      </div>
+      <div class="list">
+        <div class="ci left" style="animation-delay:8.88s"><div class="n" style="background:#FFE6B8"><i>1</i>🧘</div>
+          <div class="tx"><b>Boleh duduk</b><span class="up" style="animation-delay:10.4s">dengan sedikit sokongan<br>+ kawal kepala dengan baik</span></div>
+          <div class="tick"><em class="pop" style="animation-delay:13.2s">✅</em></div></div>
+        <div class="ci left" style="animation-delay:14.04s"><div class="n" style="background:#D4ECFA"><i>2</i>👀</div>
+          <div class="tx"><b>Minat dengan makanan</b><span class="up" style="animation-delay:16.4s">pandang, capai, buka mulut<br>bila sudu dekat 😮</span></div>
+          <div class="tick"><em class="pop" style="animation-delay:19.3s">✅</em></div></div>
+        <div class="ci left" style="animation-delay:20.08s"><div class="n" style="background:#FFE1EA"><i>3</i>😋</div>
+          <div class="tx"><b>Boleh telan</b><span class="up" style="animation-delay:21.96s">tak tolak keluar makanan<br>dengan lidah 👅</span></div>
+          <div class="tick"><em class="pop" style="animation-delay:23.4s">✅</em></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- [3] 24.05 – 34.25  Cara mula -->
+  <section class="scene s3" style="animation-delay:24.05s,34.25s">
+    <div class="bg"></div>
+    <div class="content">
+      <div class="heading up" style="animation-delay:24.14s">Cara mula 🥄</div>
+      <div class="bowlRow pop" style="animation-delay:24.3s">
+        <div class="bw" data-bowl></div>
+        <div class="spoonWrap"><div class="feed" data-spoon></div></div>
+      </div>
+      <div class="pills">
+        <div class="pill o pop" style="animation-delay:24.88s">1–2 sudu kecil</div>
+        <div class="pill pop" style="animation-delay:27.44s">Dilumatkan 🥣</div>
+      </div>
+      <div class="iron up" style="animation-delay:28.64s">💪 Kaya zat besi</div>
+      <div class="tiles">
+        <div class="tile pop" style="animation-delay:31.16s"><span class="e">🍚</span>Bubur nasi</div>
+        <div class="tile pop" style="animation-delay:31.9s"><span class="e">🐔</span>Ayam</div>
+        <div class="tile pop" style="animation-delay:32.78s"><span class="e">🐟</span>Ikan</div>
+        <div class="tile pop" style="animation-delay:33.5s"><span class="e">🥩</span>Daging</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- [4] 34.25 – 41.82  Satu makanan baru -->
+  <section class="scene s4" style="animation-delay:34.25s,41.82s">
+    <div class="bg"></div>
+    <div class="content">
+      <div class="heading up" style="animation-delay:34.4s"><span style="color:#3FB58A">1</span> makanan baru<br>pada <span style="color:#3FB58A">1</span> masa 🥕</div>
+      <div class="cal">
+        <div class="day pop" style="animation-delay:38.22s"><div class="h">Hari 1</div><div class="b">🥕</div></div>
+        <div class="day pop" style="animation-delay:38.6s"><div class="h">Hari 2</div><div class="b">🥕</div></div>
+        <div class="day pop" style="animation-delay:39.02s"><div class="h">Hari 3</div><div class="b">🥕</div></div>
+      </div>
+      <div class="arrowNew up" style="animation-delay:39.3s">Tunggu <b>2–3 hari</b> ⏳</div>
+      <div class="watch pop" style="animation-delay:39.94s"><b>👀 Perhati tanda alahan</b><span>ruam, bengkak, muntah,<br>cirit-birit</span></div>
+    </div>
+  </section>
+
+  <!-- [5] 41.82 – 49.58  Elakkan -->
+  <section class="scene s5" style="animation-delay:41.82s,49.58s">
+    <div class="bg"></div>
+    <div class="content">
+      <div class="heading pop" style="animation-delay:41.9s">❌ Elakkan</div>
+      <div class="cards" style="width:100%">
+        <div class="card warn left" style="animation-delay:42.38s"><span class="ic">🍯</span><div>Madu<small>sebelum umur 1 tahun</small></div></div>
+        <div class="card warn left" style="animation-delay:44.54s"><span class="ic">🧂</span><div>Tambah garam & gula 🍬</div></div>
+        <div class="card warn left" style="animation-delay:46.58s"><span class="ic">✂️</span><div>Potong kecil 🍇<small>makanan yang boleh buat tercekik</small></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- [6] 49.58 – 58.65  Susu + keselamatan -->
+  <section class="scene s6" style="animation-delay:49.58s,58.65s">
+    <div class="bg"></div>
+    <div class="content">
+      <div class="milk left" style="animation-delay:49.68s"><span class="e">🍼</span>
+        <div><b>Susu masih<br><em>makanan utama</em></b><span class="up" style="animation-delay:51.08s">susu ibu / formula<br>sebelum umur 1 tahun</span></div></div>
+      <div class="babyWrap pop" style="animation-delay:53.0s">
+        <div class="circle" data-baby='{"eyes":"happy","mouth":"smile","headAnim":"tilt","suit":"#B9A6F2"}'></div>
+      </div>
+      <div class="cards" style="width:100%">
+        <div class="card left" style="animation-delay:55.28s"><span class="ic" style="background:#FFE6B8">🪑</span>Duduk tegak</div>
+        <div class="card left" style="animation-delay:56.34s"><span class="ic" style="background:#D4ECFA">👀</span>Sentiasa diawasi</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- [7] 58.65 – 63.3  Outro -->
+  <section class="scene s7" style="animation-delay:58.65s,199s">
+    <div class="bg"></div>
+    <div class="content">
+      <div class="babyWrap pop" style="animation-delay:58.75s">
+        <div class="circle bob" data-baby='{"eyes":"happy","mouth":"smile","headAnim":"tilt","suit":"#FFB3C6"}'></div>
+        <div class="deco" style="left:-10px;top:100px"><span class="heartUp" style="display:inline-block;animation-delay:59.1s">💗</span></div>
+        <div class="deco" style="right:0;top:50px"><span class="heartUp" style="display:inline-block;animation-delay:59.9s">🥣</span></div>
+      </div>
+      <div class="big up" style="animation-delay:58.9s">Sedia, perlahan,<br>&amp; <b>selamat</b> 💛</div>
+      <div class="outroLogo pop" style="animation-delay:59.2s"><img class="bob" src="../assets/logo/wordmark.png"></div>
+      <div class="cta up" style="animation-delay:59.5s">Follow untuk tips baby setiap hari! 👶</div>
+      <div class="disc up" style="animation-delay:60.0s">Info umum sahaja. Rujuk doktor atau pakar pemakanan jika ada alahan atau kebimbangan.</div>
+    </div>
+  </section>
+</div>
+
+<script src="../assets/baby.js"></script>
+<script src="../assets/food.js"></script>
+<script>
+  document.querySelectorAll('[data-baby]').forEach(el => el.innerHTML = baby(JSON.parse(el.dataset.baby)));
+  document.querySelectorAll('[data-spoon]').forEach(el => el.innerHTML = spoon());
+  document.querySelectorAll('[data-bowl]').forEach(el => el.innerHTML = bowl());
+  const decoColors = {s1:'#FFD27A', s2:'#9FE0C4', s3:'#FFC08A', s4:'#A8D8F5', s5:'#FFADA8', s6:'#C9B8FF', s7:'#D9C2FF'};
+  for (const [cls, col] of Object.entries(decoColors)) decorate(document.querySelector('.' + cls + ' .bg'), col);
+</script>
+</body>
+</html>
