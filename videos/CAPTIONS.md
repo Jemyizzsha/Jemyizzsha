@@ -263,3 +263,31 @@ Follow @infosicomel untuk tips baby setiap hari.
 
 #infosicomel #babymenangis #babymeragam #newborn #tipsbaby #parentingmalaysia #ibubaru #ayahbaru #mommylife #pantang
 ```
+
+---
+
+## 10 · Perkembangan Baby 0–12 Bulan
+
+```
+Bila baby patut senyum, duduk & berdiri? 🤔 Jom tengok peringkat perkembangan 0–12 bulan 📈
+
+👶 2 bulan: senyum bila diajak bercakap, angkat kepala sekejap masa meniarap
+👶 4 bulan: kepala stabil bila didukung, mula ketawa kecil
+👶 6 bulan: boleh berguling, capai mainan dengan tangan
+👶 9 bulan: duduk tanpa sokongan, menoleh bila nama dipanggil
+👶 12 bulan: tarik badan untuk berdiri, berjalan sambil berpaut, lambai "bye-bye" 👋
+
+🐾 Merangkak? Biasanya 6–10 bulan. Ada baby yang terus berjalan, dan itu okay!
+
+💛 Setiap baby berbeza. Baby pramatang dinilai ikut umur dari tarikh jangkaan lahir.
+
+🩺 Jumpa doktor kalau baby hilang kemahiran yang dah ada, atau mak ayah rasa risau.
+📘 Semak juga buku rekod kesihatan anak.
+
+Baby korang dah sampai tahap mana? Komen bawah 👇
+Follow @infosicomel untuk tips baby setiap hari.
+
+ℹ️ Info umum sahaja. Umur ialah anggaran; rujuk doktor untuk penilaian perkembangan anak.
+
+#infosicomel #perkembanganbaby #milestonebaby #tumbesaran #tipsbaby #newborn #parentingmalaysia #ibubaru #ayahbaru #mommylife
+```
