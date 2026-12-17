@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<title>info sicomel — Beg Hospital Bersalin: Checklist Ibu & Baby</title>
+<!-- DURATION: 59.1 -->
+<!-- Suara: ElevenLabs (Syalala, eleven_v4), take A. Masa animasi ikut cap masa perkataan dari ElevenLabs.
+     Susun atur ikut zon selamat TikTok: semua isi dalam x 64–940, y 170–1440 (semak: node check-safe.js 13-beg-hospital) -->
+<link rel="stylesheet" href="../assets/common.css">
+<link rel="stylesheet" href="../assets/safezone.css">
+<style>
+  .s1 .bg{background:linear-gradient(170deg,#FFE0E6,#FFF8EE 60%,#FFE3EC)}
+  .s2 .bg{background:linear-gradient(170deg,#FFF0C9,#FFF8EE 70%)}
+  .s3 .bg{background:linear-gradient(170deg,#FFE1EA,#FFF8EE 70%)}
+  .s4 .bg{background:linear-gradient(170deg,#DDF1FB,#FFF8EE 70%)}
+  .s5 .bg{background:linear-gradient(170deg,#DDF5EA,#FFF8EE 70%)}
+  .s6 .bg{background:linear-gradient(170deg,#E9E1FF,#FFF8EE 70%)}
+  .s7 .bg{background:linear-gradient(170deg,#DDF1FB,#FFF8EE 60%,#FFE6EF)}
+  .s8 .bg{background:linear-gradient(170deg,#EFE3FF,#FFE6EF 65%,#FFF4E8)}
+
+  .title{font:700 88px/1.05 Fredoka,"Noto Color Emoji";text-align:center}
+  .title em{font-style:normal;color:#E2728F}
+  .sub{font:800 50px/1.25 Nunito,"Noto Color Emoji";text-align:center;margin-top:22px}
+  .heading{margin-top:0;font-size:68px;text-align:center}
+  .pulse{animation:pulse 1.2s ease-in-out infinite}
+  @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+  .tick{position:absolute;right:-10px;top:-10px;width:54px;height:54px;border-radius:50%;background:#3FB58A;color:#fff;display:grid;place-items:center;font:700 34px/1 Fredoka;box-shadow:0 4px 10px rgba(0,0,0,.15)}
+
+  /* s1 */
+  .bagBig{position:relative;width:560px;height:448px;margin-top:30px}
+  .bagBig .b{width:100%;height:100%}
+  .badge36{position:absolute;right:-60px;top:-24px;width:190px;height:190px;border-radius:50%;background:#8C6CD6;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font:700 82px/0.9 Fredoka;box-shadow:0 10px 0 rgba(0,0,0,.1)}
+  .badge36 small{font-size:32px;margin-top:8px}
+  .preg{position:absolute;left:-50px;top:-20px;font:130px/1 "Noto Color Emoji"}
+
+  /* s2 */
+  .docs{display:flex;flex-direction:column;gap:26px;width:100%;margin-top:44px}
+  .doc{position:relative;display:flex;align-items:center;gap:26px;background:#fff;border-radius:40px;padding:26px 30px;box-shadow:0 10px 26px rgba(120,80,100,.1);font:700 52px/1.1 Fredoka}
+  .doc .e{flex:none;width:130px;height:130px;border-radius:34px;display:grid;place-items:center;font:80px/1 "Noto Color Emoji"}
+  .doc small{display:block;font:800 34px/1.2 Nunito;color:#7A6A82;margin-top:6px}
+  .doc .tick{right:20px;top:50%;margin-top:-27px}
+
+  /* grid item */
+  .grid{display:grid;gap:20px;width:100%;margin-top:30px}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .it{position:relative;background:#fff;border-radius:34px;padding:18px 8px 16px;text-align:center;box-shadow:0 8px 22px rgba(120,80,100,.1);font:700 34px/1.12 Fredoka}
+  .it .e{display:block;font:84px/1.1 "Noto Color Emoji";margin-bottom:6px}
+  .it.hl{background:#FFF4D6;border:4px solid #F2B33D}
+  .s3 .heading,.s4 .heading{display:flex;align-items:center;justify-content:center;gap:20px}
+  .miniBag{width:150px;height:120px;flex:none}
+  .lupa{margin-top:22px;font:700 46px/1 Fredoka,"Noto Color Emoji";color:#C98A10;text-align:center}
+  .s4 .it{font-size:38px;padding:24px 8px 22px}
+  .s4 .it .e{font-size:100px}
+
+  /* s5 */
+  .seat{width:640px;height:553px;margin-top:20px}
+  .s5 .tipc{display:flex;align-items:center;gap:18px;background:#fff;border-radius:34px;padding:18px 24px;font:700 46px/1.15 Fredoka,"Noto Color Emoji";width:100%;margin-top:18px;box-shadow:0 8px 20px rgba(120,80,100,.08)}
+  .tipc .ic{flex:none;width:80px;height:80px;border-radius:50%;display:grid;place-items:center;font-size:46px;background:#E4F7EE}
+
+  /* s6 */
+  .bags{display:flex;gap:30px;width:100%;margin-top:40px}
+  .bags .pn{flex:1;background:#fff;border-radius:44px;padding:26px 14px 22px;text-align:center;box-shadow:0 10px 26px rgba(120,80,100,.1)}
+  .bags .pn .b{width:100%;aspect-ratio:400/320}
+  .bags .pn b{display:block;font:700 48px/1.1 Fredoka;margin-top:10px}
+  .where{display:flex;gap:24px;width:100%;margin-top:34px}
+  .where div{flex:1;background:#8C6CD6;color:#fff;border-radius:40px;padding:26px 10px;text-align:center;font:700 44px/1.15 Fredoka}
+  .where .e{display:block;font:96px/1.1 "Noto Color Emoji";margin-bottom:6px}
+  .s6 .vs{font:700 40px/1 Fredoka;color:#8C6CD6;text-align:center;margin-top:30px}
+
+  /* s7 */
+  .clip{position:relative;width:560px;background:#fff;border-radius:40px;padding:80px 40px 40px;margin-top:50px;box-shadow:0 14px 30px rgba(80,100,140,.14)}
+  .clip:before{content:"";position:absolute;left:50%;top:-30px;width:200px;height:70px;margin-left:-100px;background:#5AA9E6;border-radius:24px}
+  .clip .ln{display:flex;align-items:center;gap:20px;font:700 40px/1 Fredoka;margin-bottom:26px}
+  .clip .ln i{flex:none;width:50px;height:50px;border-radius:14px;border:5px solid #BFE6D3;display:grid;place-items:center;font-style:normal;font-size:32px}
+  .clip .ln span{flex:1;height:22px;border-radius:11px;background:#EDE7F2}
+  .hosp{font:150px/1 "Noto Color Emoji";margin-top:10px}
+  .diff{margin-top:34px;width:100%;background:#FFF4D6;border:4px dashed #F2B33D;border-radius:40px;padding:24px;text-align:center;font:700 48px/1.2 Fredoka,"Noto Color Emoji";color:#8A6A2A}
+
+  /* s8 */
+  .s8 .bagBig{width:440px;height:352px;margin-top:0}
+  .big{font:700 74px/1.1 Fredoka,"Noto Color Emoji";text-align:center;margin-top:24px}
+  .big b{color:#E2728F}
+  .s8 .outroLogo{margin-top:26px}
+  .s8 .outroLogo img{width:430px}
+  .cta{margin-top:22px;background:#DC6B8C;color:#fff;border-radius:60px;padding:22px 40px;font:600 40px/1.2 Fredoka,"Noto Color Emoji";text-align:center;box-shadow:0 14px 30px rgba(220,107,140,.35)}
+  .disc{margin-top:22px;font:600 30px/1.35 Nunito;opacity:.6;text-align:center;max-width:780px}
+</style>
+</head>
+<body class="tt">
+<div id="stage">
+  <div class="brand"><img class="ic" src="../assets/logo/icon-round.png"><img class="wm" src="../assets/logo/wordmark.png"></div>
+
+  <!-- [1] 0 – 7.95 -->
+  <section class="scene s1" style="animation-delay:-.6s,7.95s">
+    <div class="bg"></div>
+    <div class="content">
+      <div class="title pop" style="animation-delay:0s">Dah trimester<br><em>ketiga?</em> 🤰</div>
+      <div class="bagBig pop" style="animation-delay:1.92s">
+        <div class="b bob" data-bag='{"label":"🏥"}'></div>
+        <div class="badge36 pop" style="animation-delay:5.36s"><div class="pulse">36</div><small>minggu</small></div>
+      </div>
+      <div class="sub up" style="animation-delay:2.4s">Siapkan <span style="color:#E2728F">beg hospital bersalin!</span> 🧳</div>
+      <div class="sub up" style="animation-delay:5.36s;margin-top:10px;color:#8C6CD6">Siap sebelum 36 minggu ✅</div>
+    </div>
+  </section>
+
+  <!-- [2] 7.95 – 15.75  Dokumen -->
+  <section class="scene s2" style="animation-delay:7.95s,15.75s">
+    <div class="bg"></div>
+    <div class="content">
+      <div class="heading up" style="animation-delay:8.16s">📂 Dokumen penting</div>
+      <div class="docs">
+        <div class="doc left" style="animation-delay:10.08s"><span class="e" style="background:#D4ECFA">🪪</span><div>Kad pengenalan</div><span class="tick pop" style="animation-delay:10.9s">✓</span></div>
+        <div class="doc left" style="animation-delay:11.2s"><span class="e" style="background:#FFD6E2">📕</span><div>Buku pink<small>rekod antenatal</small></div><span class="tick pop" style="animation-delay:13.1s">✓</span></div>
+        <div class="doc left" style="animation-delay:13.88s"><span class="e" style="background:#FFE6B8">📄</span><div>Insurans<small>jika ada</small></div><span class="tick pop" style="animation-delay:15.0s">✓</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- [3] 15.75 – 28.95  Untuk ibu -->
+  <section class="scene s3" style="animation-delay:15.75s,28.95s">
+    <div class="bg"></div>
+    <div class="content">
+      <div class="heading up" style="animation-delay:15.92s"><div class="miniBag" data-bag='{"label":"IBU"}'></div>Untuk ibu</div>
+      <div class="grid g3">
+        <div class="it pop" style="animation-delay:17.04s"><span class="e">👚</span>Baju longgar (senang menyusu)</div>
+        <div class="it pop" style="animation-delay:19.36s"><span class="e">🌸</span>Pad bersalin</div>
+        <div class="it pop" style="animation-delay:20.48s"><span class="e">🩲</span>Seluar dalam pakai buang</div>
+        <div class="it pop" style="animation-delay:22.04s"><span class="e">🧖‍♀️</span>Tuala</div>
+        <div class="it pop" style="animation-delay:22.96s"><span class="e">🪥</span>Berus gigi</div>
+        <div class="it pop" style="animation-delay:24.0s"><span class="e">🩴</span>Selipar</div>
+        <div class="it hl pop" style="animation-delay:25.68s"><span class="e">🤱</span>Bra menyusu</div>
+        <div class="it hl pop" style="animation-delay:26.8s"><span class="e">🧦</span>Stokin</div>
+        <div class="it hl pop" style="animation-delay:27.68s"><span class="e">🔌</span>Pengecas telefon</div>
+      </div>
+      <div class="lupa up" style="animation-delay:24.96s">⭐ Jangan lupa!</div>
+    </div>
+  </section>
+
+  <!-- [4] 28.95 – 38.15  Untuk baby -->
+  <section class="scene s4" style="animation-delay:28.95s,38.15s">
+    <div class="bg"></div>
+    <div class="content">
+      <div class="heading up" style="animation-delay:29.04s"><div class="miniBag" data-bag='{"label":"BABY","col":"#A8D8F5","dark":"#4A8FD0"}'></div>Untuk baby</div>
+      <div class="grid g3">
+        <div class="it pop" style="animation-delay:30.16s"><span class="e">👕</span>Baju<br>3–4 pasang</div>
+        <div class="it pop" style="animation-delay:32.32s"><span class="e">🧷</span>Lampin newborn</div>
+        <div class="it pop" style="animation-delay:33.56s"><span class="e">🧣</span>Kain bedung</div>
+        <div class="it pop" style="animation-delay:34.64s"><span class="e">🧤</span>Sarung tangan & kaki</div>
+        <div class="it pop" style="animation-delay:36.4s"><span class="e">🧢</span>Topi</div>
+        <div class="it pop" style="animation-delay:37.2s"><span class="e">🧻</span>Tisu basah</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- [5] 38.15 – 43.0  Kerusi kereta -->
+  <section class="scene s5" style="animation-delay:38.15s,43.0s">
+    <div class="bg"></div>
+    <div class="content">
+      <div class="heading up" style="animation-delay:38.24s">🚗 Untuk balik nanti</div>
+      <div class="seat pop" style="animation-delay:39.48s" data-seat></div>
+      <div class="tipc left" style="animation-delay:40.0s"><span class="ic">💺</span>Kerusi kereta baby</div>
+      <div class="tipc left" style="animation-delay:41.6s"><span class="ic">✅</span>Dah dipasang dengan betul</div>
+    </div>
+  </section>
+
+  <!-- [6] 43.0 – 49.1  Tips -->
+  <section class="scene s6" style="animation-delay:43.0s,49.1s">
+    <div class="bg"></div>
+    <div class="content">
+      <div class="heading pop" style="animation-delay:43.12s">💡 Tips</div>
+      <div class="bags">
+        <div class="pn pop" style="animation-delay:44.48s"><div class="b" data-bag='{"label":"IBU"}'></div><b>Beg ibu</b></div>
+        <div class="pn pop" style="animation-delay:45.28s"><div class="b" data-bag='{"label":"BABY","col":"#A8D8F5","dark":"#4A8FD0"}'></div><b>Beg baby</b></div>
+      </div>
+      <div class="vs up" style="animation-delay:46.36s">Letak beg…</div>
+      <div class="where">
+        <div class="pop" style="animation-delay:46.92s"><span class="e">🚪</span>Dekat pintu</div>
+        <div class="pop" style="animation-delay:48.08s"><span class="e">🚗</span>Dalam kereta</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- [7] 49.1 – 54.55  Senarai hospital -->
+  <section class="scene s7" style="animation-delay:49.1s,54.55s">
+    <div class="bg"></div>
+    <div class="content">
+      <div class="heading up" style="animation-delay:49.2s">Semak senarai<br>hospital pilihan 📋</div>
+      <div class="clip pop" style="animation-delay:49.9s">
+        <div class="ln"><i class="pop" style="animation-delay:50.6s">✅</i><span></span></div>
+        <div class="ln"><i class="pop" style="animation-delay:51.0s">✅</i><span></span></div>
+        <div class="ln"><i class="pop" style="animation-delay:51.4s">✅</i><span style="width:60%;flex:none"></span></div>
+        <div class="ln" style="margin-bottom:0"><i></i><span></span></div>
+      </div>
+      <div class="diff pop" style="animation-delay:52.72s">🏥 Setiap hospital<br>mungkin berbeza</div>
+    </div>
+  </section>
+
+  <!-- [8] 54.55 – 59.1  Outro -->
+  <section class="scene s8" style="animation-delay:54.55s,199s">
+    <div class="bg"></div>
+    <div class="content">
+      <div class="bagBig pop" style="animation-delay:54.65s">
+        <div class="b bob" data-bag='{"label":"✅"}'></div>
+        <div class="deco" style="left:-10px;top:30px"><span class="heartUp" style="display:inline-block;animation-delay:55.0s">💗</span></div>
+        <div class="deco" style="right:0;top:0"><span class="heartUp" style="display:inline-block;animation-delay:55.8s">👶</span></div>
+      </div>
+      <div class="big up" style="animation-delay:54.8s">Beg siap,<br>hati pun <b>tenang</b> 💛</div>
+      <div class="outroLogo pop" style="animation-delay:55.1s"><img class="bob" src="../assets/logo/wordmark.png"></div>
+      <div class="cta up" style="animation-delay:55.4s">Follow untuk tips baby setiap hari! 👶</div>
+      <div class="disc up" style="animation-delay:55.9s">Senarai umum sahaja. Ikut senarai &amp; nasihat hospital pilihan anda.</div>
+    </div>
+  </section>
+</div>
+
+<script src="../assets/baby.js"></script>
+<script src="../assets/people.js"></script>
+<script src="../assets/bag.js"></script>
+<script>
+  document.querySelectorAll('[data-bag]').forEach(el => el.innerHTML = hospitalBag(JSON.parse(el.dataset.bag)));
+  document.querySelectorAll('[data-seat]').forEach(el => el.innerHTML = carSeat());
+  const decoColors = {s1:'#FFB3C6', s2:'#FFD27A', s3:'#FFB3C6', s4:'#A8D8F5', s5:'#9FE0C4', s6:'#C9B8FF', s7:'#A8D8F5', s8:'#D9C2FF'};
+  for (const [cls, col] of Object.entries(decoColors)) decorate(document.querySelector('.' + cls + ' .bg'), col);
+</script>
+</body>
+</html>

@@ -347,3 +347,40 @@ Follow @infosicomel untuk tips baby setiap hari.
 
 #infosicomel #babymenangis #pujukbaby #babymeragam #tipsbaby #newborn #parentingmalaysia #ibubaru #ayahbaru #mommylife
 ```
+
+## 13 · Beg Hospital Bersalin: Checklist Ibu & Baby
+
+```
+Dah trimester ketiga? 🤰 Jom siapkan beg hospital bersalin, paling baik sebelum 36 minggu! 🧳
+
+📂 Dokumen penting:
+🪪 Kad pengenalan
+📕 Buku pink (rekod antenatal)
+📄 Dokumen insurans (jika ada)
+
+👩 Untuk ibu:
+👚 Baju longgar yang senang menyusu
+🌸 Pad bersalin
+🩲 Seluar dalam pakai buang
+🧖‍♀️ Tuala · 🪥 Berus gigi · 🩴 Selipar
+⭐ Jangan lupa: bra menyusu, stokin & pengecas telefon 🔌
+
+👶 Untuk baby:
+👕 3–4 pasang baju
+🧷 Lampin newborn
+🧣 Kain bedung
+🧤 Sarung tangan & kaki · 🧢 Topi
+🧻 Tisu basah
+
+🚗 Untuk balik: kerusi kereta baby yang dah dipasang dengan betul.
+
+💡 Tips: asingkan beg ibu & beg baby, letak dekat pintu atau dalam kereta.
+🏥 Semak juga senarai dari hospital pilihan, setiap hospital mungkin berbeza.
+
+Save & share dengan bakal ibu ayah! Apa lagi yang korang bawa dulu? Komen bawah 👇
+Follow @infosicomel untuk tips baby setiap hari.
+
+ℹ️ Senarai umum sahaja. Ikut senarai & nasihat hospital pilihan anda.
+
+#infosicomel #beghospital #begbersalin #checklistbersalin #trimesterketiga #ibumengandung #parentingmalaysia #ibubaru #ayahbaru #mommylife
+```
