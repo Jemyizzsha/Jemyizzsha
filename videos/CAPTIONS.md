@@ -452,3 +452,44 @@ Follow @infosicomel untuk tips baby setiap hari.
 
 #infosicomel #bersalin #persediaanbersalin #dewanbersalin #beghospital #ibumengandung #trimesterketiga #parentingmalaysia #ibubaru #ayahbaru
 ```
+
+## 16 · Tanda Nak Bersalin: Bila Perlu Ke Hospital?
+
+```
+Sakit perut ni dah nak bersalin ke, atau kontraksi palsu? 🤰🤔 Jom kenal tandanya 👇
+
+🙅‍♀️ KONTRAKSI PALSU
+🔀 Tak teratur
+➖ Tak makin kuat
+😴 Selalunya hilang bila rehat / tukar posisi
+
+✅ KONTRAKSI SEBENAR
+⏩ Makin kerap · 💪 Makin kuat · 🔁 Datang secara teratur, walaupun ibu berehat
+
+👀 TANDA LAIN
+🩸 Lendir bercampur sedikit darah
+😖 Sakit belakang yang datang & pergi
+💧 Air ketuban pecah
+
+⏱️ CARA KIRA KONTRAKSI
+Dari MULA satu kontraksi hingga MULA kontraksi seterusnya. Guna jam atau aplikasi di telefon 📱
+
+🏥 BILA KE HOSPITAL? (anak pertama)
+Biasanya bila kontraksi datang lebih kurang setiap 5 minit, selama 1 jam. Tapi ikut nasihat doktor anda 👩‍⚕️
+
+🚨 TERUS KE HOSPITAL KALAU:
+💧 Air ketuban pecah
+🩸 Ada pendarahan
+👶 Baby kurang bergerak
+😫 Sakit perut yang teruk
+🤕 Sakit kepala teruk dengan pandangan kabur
+
+📅 Belum cukup 37 minggu & ada kontraksi teratur? Segera dapatkan rawatan 🚑
+
+Ni episod pertama siri bersalin! Lepas ni tengok video beg hospital 🎒 & dah sampai hospital 🏥. Share dengan bakal ibu ayah 💛
+Follow @infosicomel untuk tips baby setiap hari.
+
+ℹ️ Info umum sahaja. Ikut nasihat doktor anda. Jika ragu-ragu, hubungi atau pergi ke hospital.
+
+#infosicomel #tandabersalin #kontraksi #bersalin #persediaanbersalin #ibumengandung #trimesterketiga #parentingmalaysia #ibubaru #ayahbaru
+```

@@ -21,6 +21,7 @@ Video tips penjagaan baby dalam bentuk animasi, format **menegak 1080×1920 (9:1
 | 13 | Beg hospital bersalin: checklist ibu & baby (ElevenLabs, zon selamat TikTok) | 59 saat | `output/13-beg-hospital.mp4` |
 | 14 | Vaksin baby: jangan terlepas jadual (ElevenLabs, zon selamat TikTok) | 66 saat | `output/14-imunisasi.mp4` |
 | 15 | Dah sampai hospital, nak buat apa? (ElevenLabs, zon selamat TikTok) | 74 saat | `output/15-sampai-hospital.mp4` |
+| 16 | Tanda nak bersalin: bila perlu ke hospital? (ElevenLabs, zon selamat TikTok) | 69 saat | `output/16-tanda-bersalin.mp4` |
 
 ## Cara ia dibina
 
@@ -37,6 +38,7 @@ videos/
 │   ├── soothe.js       ← baby berbedung, puting tiruan, gelombang bunyi (video 12)
 │   ├── bag.js          ← beg hospital & kerusi kereta baby (video 13)
 │   ├── vaccine.js      ← buku rekod kesihatan & perisai (video 14)
+│   ├── labor.js        ← graf kontraksi & cara kira kontraksi (video 16)
 │   └── fonts/          ← Fredoka & Nunito (lesen OFL, bebas digunakan)
 ├── 01-tanda-baby-lapar/
 │   ├── index.html      ← skrip & susunan babak video
