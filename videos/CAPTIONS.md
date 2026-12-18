@@ -384,3 +384,35 @@ Follow @infosicomel untuk tips baby setiap hari.
 
 #infosicomel #beghospital #begbersalin #checklistbersalin #trimesterketiga #ibumengandung #parentingmalaysia #ibubaru #ayahbaru #mommylife
 ```
+
+## 14 · Vaksin Baby: Jangan Terlepas Jadual!
+
+```
+Vaksin baby dah cukup ke? 💉 Jom semak, jangan sampai terlepas! 🛡️
+
+🇲🇾 Vaksin bawah Program Imunisasi Kebangsaan (PIK) PERCUMA di klinik kesihatan kerajaan.
+👶 Baby mula dapat vaksin sejak lahir, dan kebanyakannya dalam 2 tahun pertama.
+
+📘 Tarikh vaksin seterusnya ada dalam buku rekod kesihatan anak:
+👜 Bawa buku setiap kali ke klinik
+🔔 Set peringatan dalam telefon
+
+😱 Terlepas tarikh? Jangan tunggu! Terus ke klinik, doktor akan bantu sambung jadual.
+
+👍 Biasa lepas vaksin (selalunya hilang dalam 1–2 hari):
+🌡️ Demam ringan
+🔴 Merah / bengkak di tempat suntikan
+😣 Baby lebih meragam
+
+🚨 Jumpa doktor SEGERA kalau:
+🔥 Demam tinggi · ⚡ Sawan · 😮‍💨 Susah bernafas · 😶 Bengkak muka · 😭 Menangis luar biasa lama
+
+➕ Ada juga vaksin tambahan (pilihan) seperti rotavirus & influenza. Tanya doktor kalau berminat.
+
+Tag pasangan korang supaya sama-sama ingat tarikh vaksin! 👇
+Follow @infosicomel untuk tips baby setiap hari.
+
+ℹ️ Info umum sahaja. Jadual tepat ikut buku rekod kesihatan anak & nasihat klinik.
+
+#infosicomel #vaksinbaby #imunisasi #jadualvaksin #klinikkesihatan #tipsbaby #parentingmalaysia #ibubaru #ayahbaru #mommylife
+```

@@ -19,6 +19,7 @@ Video tips penjagaan baby dalam bentuk animasi, format **menegak 1080×1920 (9:1
 | 11 | Mula makanan pejal: tanda baby dah sedia (ElevenLabs, zon selamat TikTok) | 63 saat | `output/11-mpasi.mp4` |
 | 12 | Cara-cara pujuk baby menangis (ElevenLabs, zon selamat TikTok) | 72 saat | `output/12-pujuk-baby.mp4` |
 | 13 | Beg hospital bersalin: checklist ibu & baby (ElevenLabs, zon selamat TikTok) | 59 saat | `output/13-beg-hospital.mp4` |
+| 14 | Vaksin baby: jangan terlepas jadual (ElevenLabs, zon selamat TikTok) | 66 saat | `output/14-imunisasi.mp4` |
 
 ## Cara ia dibina
 
@@ -34,6 +35,7 @@ videos/
 │   ├── food.js         ← mangkuk bubur & sudu (video 11)
 │   ├── soothe.js       ← baby berbedung, puting tiruan, gelombang bunyi (video 12)
 │   ├── bag.js          ← beg hospital & kerusi kereta baby (video 13)
+│   ├── vaccine.js      ← buku rekod kesihatan & perisai (video 14)
 │   └── fonts/          ← Fredoka & Nunito (lesen OFL, bebas digunakan)
 ├── 01-tanda-baby-lapar/
 │   ├── index.html      ← skrip & susunan babak video
@@ -102,3 +104,12 @@ Semua isi penting mesti dalam kotak **x 64–940, y 170–1440** (1080×1920).
 12. **Jadual imunisasi** — ingatkan ibu bapa semak buku rekod kesihatan anak.
 
 > Nota: kandungan kesihatan sebaiknya disemak oleh doktor / jururawat / kaunselor laktasi sebelum dimuat naik, dan kekalkan penafian "Info umum sahaja" di hujung video.
+
+### Idea tambahan (selepas video 14)
+
+13. **Kuning (jaundis) pada newborn** — bila normal, bila perlu ke klinik.
+14. **Ruam lampin** — punca, cara rawat & cegah.
+15. **Tumbuh gigi** — tanda, cara legakan, mitos.
+16. **Kolik** — apa tu kolik & cara bantu baby.
+17. **Potong kuku baby** — cara selamat.
+18. **Hidung tersumbat / selsema** — cara bantu baby bernafas lega & bila jumpa doktor.
