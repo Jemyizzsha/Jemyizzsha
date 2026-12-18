@@ -416,3 +416,39 @@ Follow @infosicomel untuk tips baby setiap hari.
 
 #infosicomel #vaksinbaby #imunisasi #jadualvaksin #klinikkesihatan #tipsbaby #parentingmalaysia #ibubaru #ayahbaru #mommylife
 ```
+
+## 15 · Dah Sampai Hospital, Nak Buat Apa?
+
+```
+Dah sampai hospital nak bersalin? 🤰🏥 Jangan panik! Ni yang biasanya akan berlaku 👇
+
+1️⃣ DAFTAR
+🛎️ Pergi ke kaunter / unit yang hospital tetapkan
+🪪 Serahkan kad pengenalan & 📕 buku pink
+
+2️⃣ PEMERIKSAAN AWAL
+🩺 Tekanan darah · 💓 Degupan jantung baby · 📈 Kontraksi · 🔍 Bukaan jalan lahir
+⏳ Masih awal? Mungkin diminta tunggu dulu
+🛏️ Dah aktif? Dibawa ke dewan bersalin
+
+3️⃣ DALAM DEWAN BERSALIN
+💊 Bincang pilihan tahan sakit dengan doktor
+🌬️ Amalkan teknik pernafasan
+📢 Beritahu staf kalau air ketuban pecah, rasa nak meneran atau ada pendarahan
+
+4️⃣ LEPAS BABY LAHIR
+🤱 Sentuhan kulit ke kulit
+🍼 Mula menyusu dalam sejam pertama
+⚖️ Baby diperiksa, ditimbang & diberi suntikan awal
+
+👨 Untuk suami / peneman: pegang dokumen, uruskan pendaftaran, beri sokongan & ikut peraturan hospital.
+
+📄 Jangan lupa daftar kelahiran baby di JPN dalam 60 hari (Semenanjung) atau 42 hari (Sabah & Sarawak)!
+
+Dah tengok video beg hospital? Ni sambungannya! Share dengan bakal ibu ayah 💛
+Follow @infosicomel untuk tips baby setiap hari.
+
+ℹ️ Proses umum sahaja. Prosedur sebenar ikut hospital masing-masing.
+
+#infosicomel #bersalin #persediaanbersalin #dewanbersalin #beghospital #ibumengandung #trimesterketiga #parentingmalaysia #ibubaru #ayahbaru
+```

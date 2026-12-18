@@ -20,6 +20,7 @@ Video tips penjagaan baby dalam bentuk animasi, format **menegak 1080×1920 (9:1
 | 12 | Cara-cara pujuk baby menangis (ElevenLabs, zon selamat TikTok) | 72 saat | `output/12-pujuk-baby.mp4` |
 | 13 | Beg hospital bersalin: checklist ibu & baby (ElevenLabs, zon selamat TikTok) | 59 saat | `output/13-beg-hospital.mp4` |
 | 14 | Vaksin baby: jangan terlepas jadual (ElevenLabs, zon selamat TikTok) | 66 saat | `output/14-imunisasi.mp4` |
+| 15 | Dah sampai hospital, nak buat apa? (ElevenLabs, zon selamat TikTok) | 74 saat | `output/15-sampai-hospital.mp4` |
 
 ## Cara ia dibina
 
