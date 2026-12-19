@@ -11,3 +11,17 @@ function diaper(o = {}) {
     ${o.heavy ? `<path d="M30 112 q50 26 100 0" fill="none" stroke="#4FA9DB" stroke-width="6" stroke-linecap="round" opacity=".6"/>` : ''}
   </svg>`;
 }
+
+// Tiub krim pelindung (video 18). creamTube({col}) : viewBox 0 0 360 200, dengan picitan krim di hujung.
+function creamTube(o = {}) {
+  const col = o.col || '#8FD3F4', dark = o.dark || '#4FA9DB';
+  return `<svg viewBox="0 0 360 200" class="baby">
+    <ellipse cx="180" cy="186" rx="150" ry="10" fill="rgba(74,59,82,.12)"/>
+    <path d="M20 50 L230 70 L230 140 L20 160 Z" fill="${col}" stroke="${dark}" stroke-width="6" stroke-linejoin="round"/>
+    <rect x="10" y="44" width="22" height="122" rx="6" fill="${dark}"/>
+    <rect x="70" y="86" width="110" height="38" rx="19" fill="#fff" opacity=".9"/>
+    <text x="125" y="114" font-family="Fredoka" font-weight="700" font-size="26" fill="${dark}" text-anchor="middle">KRIM</text>
+    <rect x="230" y="84" width="34" height="42" rx="8" fill="#fff" stroke="${dark}" stroke-width="6"/>
+    <path class="squeeze" d="M264 96 Q300 84 316 104 Q330 124 304 128 Q284 132 270 118 Z" fill="#fff" stroke="#E6DCE6" stroke-width="5"/>
+  </svg>`;
+}

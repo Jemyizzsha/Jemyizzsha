@@ -23,6 +23,7 @@ Video tips penjagaan baby dalam bentuk animasi, format **menegak 1080×1920 (9:1
 | 15 | Dah sampai hospital, nak buat apa? (ElevenLabs, zon selamat TikTok) | 74 saat | `output/15-sampai-hospital.mp4` |
 | 16 | Tanda nak bersalin: bila perlu ke hospital? (ElevenLabs, zon selamat TikTok) | 69 saat | `output/16-tanda-bersalin.mp4` |
 | 17 | Baby kuning (jaundis): bila perlu risau? (ElevenLabs, zon selamat TikTok) | 75 saat | `output/17-baby-kuning.mp4` |
+| 18 | Ruam lampin: 5 langkah atasi (ElevenLabs, zon selamat TikTok) | 52 saat | `output/18-ruam-lampin.mp4` |
 
 ## Cara ia dibina
 
