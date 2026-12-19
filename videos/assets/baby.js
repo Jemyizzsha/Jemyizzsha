@@ -1,12 +1,12 @@
 // Watak bayi "Comel" dalam SVG, dengan pelbagai ekspresi.
-// baby({eyes, mouth, brows, blush, tears, hand, suit, headAnim, bodyAnim, bottle})
+// baby({eyes, mouth, brows, blush, tears, hand, suit, headAnim, bodyAnim, bottle, skin, skinD})
 //   eyes:  'open' | 'closed' | 'happy' | 'cry'
 //   mouth: 'smile' | 'o' | 'cry' | 'wavy'
 //   brows: 'none' | 'worried'
 function baby(o = {}) {
   const c = Object.assign({ eyes: 'open', mouth: 'smile', brows: 'none', blush: 'normal', tears: false,
     hand: false, suit: '#9ED8F0', headAnim: '', bodyAnim: '', bottle: false }, o);
-  const skin = '#FFDCC0', skinD = '#F4C29E', ink = '#3B2A35';
+  const skin = c.skin || '#FFDCC0', skinD = c.skinD || '#F4C29E', ink = '#3B2A35';
 
   const eyes = {
     open: [-50, 50].map(x => `<g class="eye"><ellipse cx="${x}" cy="-4" rx="15" ry="19" fill="${ink}"/>

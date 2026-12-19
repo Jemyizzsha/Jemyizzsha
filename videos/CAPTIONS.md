@@ -493,3 +493,42 @@ Follow @infosicomel untuk tips baby setiap hari.
 
 #infosicomel #tandabersalin #kontraksi #bersalin #persediaanbersalin #ibumengandung #trimesterketiga #parentingmalaysia #ibubaru #ayahbaru
 ```
+
+## 17 · Baby Kuning (Jaundis): Bila Perlu Risau?
+
+```
+Baby nampak kuning? 💛👶 Jangan panik, tapi jangan pandang ringan! Ni yang ibu ayah perlu tahu 👇
+
+🗓️ BIASA PADA BAYI BARU LAHIR
+🔆 Selalunya paling ketara sekitar hari ke-3
+✅ Biasanya hilang dalam lebih kurang 2 minggu
+
+🔍 CARA SEMAK
+👆 Tekan lembut kulit dahi / hidung baby di tempat yang terang
+👀 Tengok juga putih mata, ✋ tapak tangan & 🦶 tapak kaki
+
+🍼 SUSUKAN DENGAN KERAP
+Sekurang-kurangnya 8 kali sehari. Bila baby menyusu & berak dengan baik, kuning lebih mudah dibuang ✨
+
+☀️ JEMUR BAWAH MATAHARI? ❌
+Tak disyorkan. Rawatan sebenar ialah 💡 fototerapi di hospital, kalau doktor nasihatkan.
+
+🧬 BABY ADA G6PD?
+Risiko kuning lebih tinggi, jadi ikut semua temujanji pemeriksaan kuning 📅
+
+🚨 SEGERA JUMPA DOKTOR KALAU:
+⏰ Kuning dalam 24 jam pertama
+📈 Kuning makin teruk / merebak sampai ke kaki
+😴 Baby terlalu mengantuk / malas menyusu
+🚼 Air kencing gelap
+💩 Najis pucat
+
+🗓️ Kuning masih ada selepas 2 minggu? Bawa baby jumpa doktor 👩‍⚕️
+
+Share dengan ibu ayah yang baru dapat baby 💛
+Follow @infosicomel untuk tips baby setiap hari.
+
+ℹ️ Info umum sahaja. Jika ragu-ragu, bawa baby berjumpa doktor.
+
+#infosicomel #babykuning #jaundis #bayibarulahir #G6PD #penjagaanbayi #ibubaru #ayahbaru #parentingmalaysia #ibupantang
+```
