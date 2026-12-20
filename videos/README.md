@@ -25,6 +25,7 @@ Video tips penjagaan baby dalam bentuk animasi, format **menegak 1080×1920 (9:1
 | 17 | Baby kuning (jaundis): bila perlu risau? (ElevenLabs, zon selamat TikTok) | 75 saat | `output/17-baby-kuning.mp4` |
 | 18 | Ruam lampin: 5 langkah atasi (ElevenLabs, zon selamat TikTok) | 52 saat | `output/18-ruam-lampin.mp4` |
 | 19 | Baby tumbuh gigi: tanda & cara legakan (ElevenLabs, zon selamat TikTok) | 68 saat | `output/19-tumbuh-gigi.mp4` |
+| 20 | Cara potong kuku baby dengan selamat (ElevenLabs, zon selamat TikTok) | 55 saat | `output/20-potong-kuku.mp4` |
 
 ## Cara ia dibina
 
@@ -43,6 +44,7 @@ videos/
 │   ├── vaccine.js      ← buku rekod kesihatan & perisai (video 14)
 │   ├── labor.js        ← graf kontraksi & cara kira kontraksi (video 16)
 │   ├── teeth.js        ← gigi comel, gelang gigit & berus gigi (video 19)
+│   ├── nails.js        ← tangan baby, pemotong kuku & kikir (video 20)
 │   └── fonts/          ← Fredoka & Nunito (lesen OFL, bebas digunakan)
 ├── 01-tanda-baby-lapar/
 │   ├── index.html      ← skrip & susunan babak video

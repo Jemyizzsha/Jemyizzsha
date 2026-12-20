@@ -568,3 +568,39 @@ Follow @infosicomel untuk tips baby setiap hari.
 
 #infosicomel #tumbuhgigi #babyteething #gigibaby #penjagaanbayi #ibubaru #ayahbaru #parentingmalaysia #tipsbaby #babymalaysia
 ```
+
+## 20 · Cara Potong Kuku Baby Dengan Selamat
+
+```
+Kuku baby tajam sampai calar muka sendiri? 😣✂️ Jom potong dengan selamat 👇
+
+📅 KERAP MANA?
+✋ Kuku jari: lebih kurang 2× seminggu
+🦶 Kuku kaki: tumbuh lebih lambat
+
+🧰 ALAT YANG SESUAI
+• Pemotong kuku khas baby
+• Gunting hujung tumpul
+• Kikir kuku yang lembut
+
+⏰ MASA TERBAIK
+🛁 Lepas mandi (kuku lebih lembut)
+😴 Masa baby sedang tidur
+
+✂️ TEKNIK
+👆 Tekan lembut hujung jari menjauhi kuku supaya kulit tak terpotong
+✋ Kuku jari: potong ikut lengkung
+🦶 Kuku kaki: potong lurus
+
+🩸 TERGORES SIKIT?
+Tekan dengan kain kasa bersih sampai berhenti. JANGAN tampal plaster, risiko tercekik ⚠️
+
+🚨 Jumpa doktor kalau kulit sekitar kuku merah, bengkak atau bernanah.
+
+Siapa yang takut nak potong kuku baby? Angkat tangan 🙋‍♀️
+Follow @infosicomel untuk tips baby setiap hari.
+
+ℹ️ Info umum sahaja. Jika ragu-ragu, rujuk doktor.
+
+#infosicomel #potongkukubaby #kukubaby #penjagaanbayi #bayibarulahir #ibubaru #ayahbaru #parentingmalaysia #tipsbaby #babymalaysia
+```
