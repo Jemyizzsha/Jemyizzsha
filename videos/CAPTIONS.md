@@ -532,3 +532,39 @@ Follow @infosicomel untuk tips baby setiap hari.
 
 #infosicomel #babykuning #jaundis #bayibarulahir #G6PD #penjagaanbayi #ibubaru #ayahbaru #parentingmalaysia #ibupantang
 ```
+
+## 19 · Baby Tumbuh Gigi: Tanda & Cara Legakan
+
+```
+Baby asyik gigit tangan, meleleh air liur & meragam? 😣🦷 Mungkin dia nak tumbuh gigi!
+
+📅 GIGI PERTAMA
+Biasanya sekitar umur 6 bulan. Ada yang awal, ada yang lambat 🐇🐢
+
+👀 TANDA BIASA
+🔴 Gusi merah & bengkak
+💧 Banyak air liur
+😬 Suka gigit benda
+🌸 Pipi merah
+😫 Susah tidur
+
+💛 CARA LEGAKAN
+1️⃣ Urut gusi perlahan dengan jari yang bersih 👆
+2️⃣ Gelang gigit yang disejukkan dalam PETI SEJUK ✅ (bukan freezer ❌)
+3️⃣ Lap air liur selalu supaya tak jadi ruam di mulut & dagu 🧻
+
+❌ ELAK
+💊 Gel kebas gusi tanpa nasihat doktor
+📿 Rantai amber / rantai gigit (risiko tercekik!)
+
+🌡️ Tumbuh gigi TAK sebabkan demam tinggi atau cirit-birit. Demam 38°C ke atas atau cirit-birit? Jumpa doktor 👩‍⚕️
+
+🪥 Gigi pertama dah keluar? Gosok 2× sehari dengan ubat gigi berfluorida sebesar butir beras 🍚
+
+Tag kawan yang baby dia tengah tumbuh gigi 💛
+Follow @infosicomel untuk tips baby setiap hari.
+
+ℹ️ Info umum sahaja. Jika ragu-ragu, rujuk doktor atau doktor gigi.
+
+#infosicomel #tumbuhgigi #babyteething #gigibaby #penjagaanbayi #ibubaru #ayahbaru #parentingmalaysia #tipsbaby #babymalaysia
+```
