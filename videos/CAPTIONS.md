@@ -646,3 +646,47 @@ Follow @infosicomel untuk tips baby setiap hari.
 
 #infosicomel #hidungtersumbat #babyselsema #penjagaanbayi #bayibarulahir #ibubaru #ayahbaru #parentingmalaysia #tipsbaby #babymalaysia
 ```
+
+## 22 · Kolik Baby: Menangis Berjam-jam, Apa Nak Buat?
+
+```
+Baby menangis berjam-jam setiap petang, susah sangat nak dipujuk? 😫 Mungkin ini kolik 👇
+
+🤔 APA ITU KOLIK?
+Baby sihat, tapi menangis:
+⏰ Lebih 3 jam sehari
+📅 Lebih 3 hari seminggu
+
+👀 TANDA KOLIK
+😡 Muka merah
+✊ Tangan digenggam
+🤸 Belakang melengkung
+🦵 Lutut ditarik ke perut
+
+🌈 BERITA BAIK
+Kolik biasanya reda bila baby berumur 3–4 bulan ✨
+
+💡 CUBA NI
+1️⃣ Dukung rapat ke dada, baby dengar degupan jantung 💓
+2️⃣ Mandi air suam + white noise perlahan 🛁🔊
+3️⃣ Masa menyusu, tegakkan baby & kerap sendawakan 🍼
+
+😮‍💨 MAK AYAH TERTEKAN?
+Letak baby dengan selamat dalam katil, rehat beberapa minit.
+🚫 JANGAN sesekali goncang baby!
+
+🚨 SEGERA DAPATKAN RAWATAN JIKA:
+• Tangisan lemah / nyaring luar biasa
+• Kebiruan atau sangat pucat
+• Susah bernafas
+• Demam
+
+👩‍⚕️ Jumpa doktor juga kalau kolik masih berterusan selepas 4 bulan.
+
+Sabar ya mak ayah, ini sementara 💗 Tag pasangan korang yang selalu teman jaga malam 👇
+Follow @infosicomel untuk tips baby setiap hari.
+
+ℹ️ Info umum sahaja. Jika ragu-ragu, rujuk doktor.
+
+#infosicomel #kolikbaby #babymenangis #penjagaanbayi #bayibarulahir #ibubaru #ayahbaru #parentingmalaysia #tipsbaby #babymalaysia
+```

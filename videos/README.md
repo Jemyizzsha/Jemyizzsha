@@ -27,6 +27,7 @@ Video tips penjagaan baby dalam bentuk animasi, format **menegak 1080×1920 (9:1
 | 19 | Baby tumbuh gigi: tanda & cara legakan (ElevenLabs, zon selamat TikTok) | 68 saat | `output/19-tumbuh-gigi.mp4` |
 | 20 | Cara potong kuku baby dengan selamat (ElevenLabs, zon selamat TikTok) | 55 saat | `output/20-potong-kuku.mp4` |
 | 21 | Hidung baby tersumbat: cara selamat legakan (ElevenLabs, zon selamat TikTok) | 65 saat | `output/21-hidung-tersumbat.mp4` |
+| 22 | Kolik baby: menangis berjam-jam, apa nak buat? (ElevenLabs, zon selamat TikTok) | 69 saat | `output/22-kolik.mp4` |
 
 ## Cara ia dibina
 
