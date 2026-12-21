@@ -604,3 +604,45 @@ Follow @infosicomel untuk tips baby setiap hari.
 
 #infosicomel #potongkukubaby #kukubaby #penjagaanbayi #bayibarulahir #ibubaru #ayahbaru #parentingmalaysia #tipsbaby #babymalaysia
 ```
+
+## 21 · Hidung Baby Tersumbat: Cara Selamat Legakan
+
+```
+Hidung baby tersumbat, susah menyusu, susah tidur? 🤧 Jom cuba 4 cara selamat ni 👇
+
+💧 1. TITIS AIR GARAM (SALINE)
+Lembutkan hingus supaya senang keluar
+
+👃 2. SEDUT PERLAHAN-LAHAN
+Guna penyedut hidung, terutama sebelum menyusu
+
+💨 3. PELEMBAP UDARA WAP SEJUK
+Tukar air & cuci setiap hari
+
+🍼 4. SUSUKAN DENGAN KERAP
+Elak baby kekurangan air
+
+😴 MASA TIDUR
+✅ Terlentang, atas permukaan rata
+❌ Jangan tinggikan kepala dengan bantal
+
+❌ BABY BAWAH 2 TAHUN, ELAK:
+• Ubat selsema
+• Semburan hidung berubat
+• Balm bermentol
+…kecuali doktor sarankan 👩‍⚕️
+
+🚨 SEGERA DAPATKAN RAWATAN JIKA:
+• Susah bernafas / bernafas laju
+• Bibir kebiruan
+• Bawah 3 bulan + demam 38°C ke atas
+
+👩‍⚕️ Jumpa doktor juga kalau baby susah menyusu atau hidung tersumbat lebih 10 hari.
+
+Cara mana paling berkesan untuk baby korang? Share kat komen 👇
+Follow @infosicomel untuk tips baby setiap hari.
+
+ℹ️ Info umum sahaja. Jika ragu-ragu, rujuk doktor.
+
+#infosicomel #hidungtersumbat #babyselsema #penjagaanbayi #bayibarulahir #ibubaru #ayahbaru #parentingmalaysia #tipsbaby #babymalaysia
+```
