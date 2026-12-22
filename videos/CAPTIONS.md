@@ -724,3 +724,40 @@ Follow @infosicomel untuk tips baby setiap hari.
 
 #infosicomel #babygigittangan #airliurbaby #tumbuhgigi #penjagaanbayi #bayibarulahir #ibubaru #parentingmalaysia #tipsbaby #babymalaysia
 ```
+
+## 24 · Baby Asyik Tarik Telinga: Tumbuh Gigi atau Jangkitan Telinga?
+
+```
+Baby asyik tarik telinga? 👂 Tumbuh gigi ke, atau jangkitan telinga? Jom kenal pasti 👇
+
+✅ SELALUNYA NORMAL
+Tarik telinga TANPA tanda lain biasanya normal:
+🔍 Baby baru jumpa telinga sendiri
+😌 Cara baby tenangkan diri
+
+🦷 TUMBUH GIGI?
+Boleh juga! Sakit gusi boleh terasa sampai ke telinga.
+
+🦠 SYAK JANGKITAN TELINGA KALAU ADA TANDA LAIN:
+🌡️ Demam
+😭 Meragam lebih dari biasa
+😫 Susah tidur
+🍼 Kurang menyusu
+🤧 Selalunya berlaku semasa / selepas selsema
+
+👩‍⚕️ JUMPA DOKTOR KALAU:
+• Cecair / nanah keluar dari telinga
+• Baby nampak tak sihat
+• Tarik telinga lebih 3 hari
+
+🚨 Bawah 3 bulan + demam 38°C ke atas? SEGERA dapatkan rawatan!
+
+☝️ Satu lagi: jangan korek telinga baby dengan cotton bud. Cukup lap bahagian luar dengan kain lembap 🧽
+
+Baby korang pun suka tarik telinga? Komen 👂 kalau ya!
+Follow @infosicomel untuk tips baby setiap hari.
+
+ℹ️ Info umum sahaja. Jika ragu-ragu, rujuk doktor.
+
+#infosicomel #babytariktelinga #jangkitantelinga #tumbuhgigi #penjagaanbayi #bayibarulahir #ibubaru #parentingmalaysia #tipsbaby #babymalaysia
+```

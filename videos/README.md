@@ -29,6 +29,7 @@ Video tips penjagaan baby dalam bentuk animasi, format **menegak 1080×1920 (9:1
 | 21 | Hidung baby tersumbat: cara selamat legakan (ElevenLabs, zon selamat TikTok) | 65 saat | `output/21-hidung-tersumbat.mp4` |
 | 22 | Kolik baby: menangis berjam-jam, apa nak buat? (ElevenLabs, zon selamat TikTok) | 69 saat | `output/22-kolik.mp4` |
 | 23 | Baby asyik gigit tangan & meleleh? Belum tentu tumbuh gigi! (ElevenLabs, zon selamat TikTok) | 64 saat | `output/23-gigit-tangan.mp4` |
+| 24 | Baby asyik tarik telinga: tumbuh gigi atau jangkitan telinga? (ElevenLabs, zon selamat TikTok) | 65 saat | `output/24-tarik-telinga.mp4` |
 
 ## Cara ia dibina
 
