@@ -690,3 +690,37 @@ Follow @infosicomel untuk tips baby setiap hari.
 
 #infosicomel #kolikbaby #babymenangis #penjagaanbayi #bayibarulahir #ibubaru #ayahbaru #parentingmalaysia #tipsbaby #babymalaysia
 ```
+
+## 23 · Baby Asyik Gigit Tangan & Meleleh? Belum Tentu Tumbuh Gigi!
+
+```
+Baby asyik gigit tangan & meleleh air liur? 🤔 Ramai ingat nak tumbuh gigi… tapi BELUM TENTU! ❌
+
+💦 KENAPA MELELEH?
+Sekitar umur 2–3 bulan, kelenjar air liur baby makin aktif. Tapi baby belum pandai telan semua, jadi ia meleleh keluar 💧
+
+🦷 GIGI PERTAMA?
+Biasanya keluar sekitar umur 6 bulan.
+
+✋👄 KENAPA ASYIK MASUK TANGAN KE MULUT?
+1️⃣ Baru jumpa tangan sendiri, nak teroka guna mulut 🔍
+2️⃣ Cara baby tenangkan diri sendiri 😌
+3️⃣ Baby lapar! Tengok tanda lain: mulut terbuka cari puting, bunyi menghisap 🍼
+
+💡 TIP MAK AYAH
+🧻 Lap air liur selalu, elak ruam
+🧼 Pastikan tangan baby bersih
+✂️ Kuku dipotong pendek
+
+👩‍⚕️ JUMPA DOKTOR KALAU:
+• Meleleh berlebihan & nampak tak sihat
+• Demam
+• Susah menelan
+
+Baby korang mula gigit tangan umur berapa? Komen bawah 👇
+Follow @infosicomel untuk tips baby setiap hari.
+
+ℹ️ Info umum sahaja. Jika ragu-ragu, rujuk doktor.
+
+#infosicomel #babygigittangan #airliurbaby #tumbuhgigi #penjagaanbayi #bayibarulahir #ibubaru #parentingmalaysia #tipsbaby #babymalaysia
+```
