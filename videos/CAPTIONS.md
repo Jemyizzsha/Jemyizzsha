@@ -761,3 +761,42 @@ Follow @infosicomel untuk tips baby setiap hari.
 
 #infosicomel #babytariktelinga #jangkitantelinga #tumbuhgigi #penjagaanbayi #bayibarulahir #ibubaru #parentingmalaysia #tipsbaby #babymalaysia
 ```
+
+## 25 · Baby Terkejut Sendiri Masa Tidur? Ini Refleks Moro!
+
+```
+Baby tengah tidur, tiba-tiba terkejut sendiri, tangan terangkat? 😲 Jangan risau, ini NORMAL! ✅
+
+🤓 NAMANYA REFLEKS MORO
+Atau "refleks terkejut".
+
+🔊 MACAM MANA JADI?
+Bila dengar bunyi kuat atau rasa macam nak jatuh:
+🙌 Baby hulur tangan luas-luas
+🤗 Kemudian rapatkan semula
+😭 Kadang-kadang sampai menangis
+
+🧠 Refleks ni sebenarnya tanda saraf baby berkembang dengan baik!
+
+📅 BILA HILANG?
+Ia akan berkurang dan biasanya hilang sebelum umur 6 bulan.
+
+😴 NAK BABY TIDUR LENA?
+Bedung boleh kurangkan sentakan, supaya baby tak mudah terjaga.
+
+✅ BEDUNG DENGAN SELAMAT
+🛏️ Baby mesti tidur terlentang
+🦵 Biar pinggul & kaki boleh bengkok dan bergerak
+🛑 Berhenti bedung sebaik baby tunjuk tanda nak meniarap
+
+👩‍⚕️ JUMPA DOKTOR KALAU:
+• Refleks berlaku sebelah badan sahaja
+• Masih ada selepas umur 6 bulan
+
+Baby korang selalu terkejut sendiri tak? Komen 😲 kalau ya!
+Follow @infosicomel untuk tips baby setiap hari.
+
+ℹ️ Info umum sahaja. Jika ragu-ragu, rujuk doktor.
+
+#infosicomel #babyterkejut #refleksmoro #bedungbaby #penjagaanbayi #bayibarulahir #ibubaru #parentingmalaysia #tipsbaby #babymalaysia
+```
