@@ -800,3 +800,41 @@ Follow @infosicomel untuk tips baby setiap hari.
 
 #infosicomel #babyterkejut #refleksmoro #bedungbaby #penjagaanbayi #bayibarulahir #ibubaru #parentingmalaysia #tipsbaby #babymalaysia
 ```
+
+## 26 · Baby Asyik Meneran & Mengeras: Sembelit Ke?
+
+```
+Baby asyik meneran, muka merah, badan mengeras? 😤 Ramai ingat sembelit… tapi BELUM TENTU! ❌
+
+👶 BAWAH 6 BULAN?
+Ramai baby meneran sampai muka merah, tapi najis yang keluar tetap LEMBUT ✅
+
+✅ INI NORMAL: DISKEZIA BAYI
+Baby masih belajar kendurkan otot punggung sambil meneran.
+🌈 Hilang sendiri dalam beberapa bulan, tak perlu ubat.
+
+🔍 NAK TAHU SEMBELIT BETUL? TENGOK NAJISNYA!
+🪨 Keras
+🏜️ Kering
+⚫ Macam butir-butir kecil
+📅 Baby jarang berak
+
+💡 CARA BANTU
+🚲 Kayuh kaki baby macam basikal
+🔃 Urut perut ikut arah jam
+🛁 Mandi air suam
+
+❌ Jangan beri julap atau ubat tanpa nasihat doktor.
+
+👩‍⚕️ JUMPA DOKTOR KALAU:
+• Ada darah dalam najis
+• Baby sangat sakit bila berak
+• Bawah 8 minggu, tak berak 2–3 hari
+
+Siapa pernah risau baby meneran sampai merah padam? Komen 😤 kalau pernah!
+Follow @infosicomel untuk tips baby setiap hari.
+
+ℹ️ Info umum sahaja. Jika ragu-ragu, rujuk doktor.
+
+#infosicomel #babymeneran #sembelitbaby #babysembelit #penjagaanbayi #bayibarulahir #ibubaru #parentingmalaysia #tipsbaby #babymalaysia
+```

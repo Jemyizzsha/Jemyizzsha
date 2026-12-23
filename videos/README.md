@@ -31,6 +31,7 @@ Video tips penjagaan baby dalam bentuk animasi, format **menegak 1080×1920 (9:1
 | 23 | Baby asyik gigit tangan & meleleh? Belum tentu tumbuh gigi! (ElevenLabs, zon selamat TikTok) | 64 saat | `output/23-gigit-tangan.mp4` |
 | 24 | Baby asyik tarik telinga: tumbuh gigi atau jangkitan telinga? (ElevenLabs, zon selamat TikTok) | 65 saat | `output/24-tarik-telinga.mp4` |
 | 25 | Baby terkejut sendiri masa tidur? Ini refleks Moro! (ElevenLabs, zon selamat TikTok) | 62 saat | `output/25-refleks-terkejut.mp4` |
+| 26 | Baby asyik meneran & mengeras: sembelit ke? (ElevenLabs, zon selamat TikTok) | 64 saat | `output/26-baby-meneran.mp4` |
 
 ## Cara ia dibina
 
