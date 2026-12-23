@@ -861,6 +861,7 @@ U terbalik 🔄 Naik dari bawah kanan, melintang, turun ke kiri
 ✋ Berhenti kalau baby tak selesa
 
 🧴 Ramai mama suggest Mamz Oil, minyak habbatus sauda, untuk rutin urut baby lepas mandi & sebelum tidur.
+⭐ 4.9 bintang dari 234 ulasan pembeli. Ada yang dah repeat 5 botol, ada yang guna sejak newborn sebagai rutin harian.
 🧪 Buat ujian dulu: sapu sikit di lengan baby, tunggu sehari. Merah/gatal? Jangan guna. Jauhkan dari mata.
 
 👩‍⚕️ JUMPA DOKTOR KALAU baby meragam berpanjangan, muntah, demam, atau perut bengkak & keras.
