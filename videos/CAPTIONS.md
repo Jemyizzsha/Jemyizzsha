@@ -838,3 +838,40 @@ Follow @infosicomel untuk tips baby setiap hari.
 
 #infosicomel #babymeneran #sembelitbaby #babysembelit #penjagaanbayi #bayibarulahir #ibubaru #parentingmalaysia #tipsbaby #babymalaysia
 ```
+
+## 27 · Baby Meragam, Perut Keras? Cuba Urut I-L-U (affiliate: Mamz Oil)
+
+```
+Baby asyik meragam, perut keras, kaki terangkat-angkat? 😫 Mungkin perut banyak angin 💨 Jom cuba urut I-L-U! 🤲
+
+⏰ TUNGGU DULU
+30 minit – 1 jam lepas menyusu, supaya baby tak muntah.
+
+💧 SAPU SEDIKIT MINYAK
+Gosok di tapak tangan sampai suam.
+
+🤲 URUT I-L-U (kiri/kanan = kiri/kanan BABY)
+I ⬇️ Dari atas ke bawah, di sebelah kiri perut baby
+L terbalik ➡️ Melintang dari kanan ke kiri, kemudian turun
+U terbalik 🔄 Naik dari bawah kanan, melintang, turun ke kiri
+
+☝️ INGAT
+🪶 Tekan lembut
+🚫 Elak pusat kalau tali pusat belum sembuh
+✋ Berhenti kalau baby tak selesa
+
+🧴 Ramai mama suggest Mamz Oil, minyak habbatus sauda, untuk rutin urut baby lepas mandi & sebelum tidur.
+🧪 Buat ujian dulu: sapu sikit di lengan baby, tunggu sehari. Merah/gatal? Jangan guna. Jauhkan dari mata.
+
+👩‍⚕️ JUMPA DOKTOR KALAU baby meragam berpanjangan, muntah, demam, atau perut bengkak & keras.
+
+🛒 Link Mamz Oil ada di beg kuning!
+
+Save video ni untuk rujukan malam nanti 🔖 Komen 🤲 kalau nak tips urut lain!
+Follow @infosicomel untuk tips baby setiap hari.
+
+ℹ️ Info umum sahaja. Jika ragu-ragu, rujuk doktor.
+#ad #affiliate
+
+#infosicomel #urutbaby #babykembung #babymeragam #mamzoil #habbatussauda #penjagaanbayi #ibubaru #parentingmalaysia #tipsbaby
+```
