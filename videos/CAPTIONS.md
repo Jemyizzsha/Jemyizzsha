@@ -876,3 +876,40 @@ Follow @infosicomel untuk tips baby setiap hari.
 
 #infosicomel #urutbaby #babykembung #babymeragam #mamzoil #habbatussauda #penjagaanbayi #ibubaru #parentingmalaysia #tipsbaby
 ```
+
+## 28 · Baby Sedu, Letak Benang Kat Dahi?
+
+```
+Baby sedu, terus letak benang kat dahi? 🧵 Ramai buat ni! Tapi tahu tak, sedu baby sebenarnya boleh hilang sendiri ✨
+
+👶 SEDU SANGAT BIASA
+Terutamanya masa atau lepas menyusu.
+
+🤔 KENAPA SEDU?
+Perut penuh atau tertelan angin → perut tolak otot diafragma → diafragma tersentak → "HIK!"
+
+😊 Kebanyakannya tak ganggu baby pun, dan berhenti sendiri dalam beberapa minit.
+
+🧵 BENANG KAT DAHI?
+Belum ada kajian yang buktikan benang boleh hentikan sedu. Kalau nak letak juga, pastikan benang tak masuk mulut baby ⚠️
+
+💡 NAK BANTU?
+💨 Sendawakan baby
+😗 Biar baby menghisap puting
+🤱 Menyusu sikit-sikit tapi kerap
+🚫 Elak lambung-lambung baby lepas menyusu
+
+👩‍⚕️ JUMPA DOKTOR KALAU SEDU DATANG DENGAN:
+• Muntah
+• Batuk
+• Susah menyusu
+• Badan melengkung
+• Atau sedu berlarutan lebih 20 minit
+
+Siapa pernah letak benang kat dahi baby? Komen 🧵 kalau pernah! 👇
+Follow @infosicomel untuk tips baby setiap hari.
+
+ℹ️ Info umum sahaja. Jika ragu-ragu, rujuk doktor.
+
+#infosicomel #babysedu #sedubaby #petuaorangtua #penjagaanbayi #bayibarulahir #ibubaru #parentingmalaysia #tipsbaby #babymalaysia
+```
