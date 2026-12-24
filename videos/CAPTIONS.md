@@ -913,3 +913,34 @@ Follow @infosicomel untuk tips baby setiap hari.
 
 #infosicomel #babysedu #sedubaby #petuaorangtua #penjagaanbayi #bayibarulahir #ibubaru #parentingmalaysia #tipsbaby #babymalaysia
 ```
+
+## 29 — Bedung Ketat Supaya Kaki Baby Lurus?
+
+```
+Bedung ketat-ketat supaya kaki baby lurus? 🦵 Ramai buat ni… tapi sebenarnya boleh bahaya ⚠️
+
+🦵 KAKI BENGKOK TU NORMAL
+Baby lahir dengan kaki bengkok sikit sebab duduk melengkung dalam rahim. Biasanya makin lurus sendiri sekitar umur 2–3 tahun ✨
+
+⚠️ KENAPA TAK BOLEH BEDUNG KAKI LURUS & RAPAT?
+Sendi pinggul baby masih lembut. Bila kaki dipaksa lurus & rapat, sendi boleh jadi longgar dan risiko displasia pinggul meningkat.
+
+✅ CARA BEDUNG YANG SELAMAT
+👕 Kemas di dada
+🩲 Longgar di pinggul
+🐸 Biar kaki bengkok ke atas & terbuka, macam kaki katak
+🛍️ Bedung siap / sleep sack: pastikan tak ketat di peha
+
+👩‍⚕️ JUMPA DOKTOR KALAU:
+• Satu kaki nampak lebih pendek
+• Kaki susah dibuka
+• Kaki bengkok sebelah sahaja atau makin teruk
+• Masih bengkok selepas umur 3 tahun
+
+Mak korang dulu bedung kaki lurus tak? Komen "kaki" 🦵👇
+Follow @infosicomel untuk tips baby setiap hari.
+
+ℹ️ Info umum sahaja. Jika ragu-ragu, rujuk doktor.
+
+#infosicomel #bedungbaby #carabedung #petuaorangtua #penjagaanbayi #bayibarulahir #ibubaru #parentingmalaysia #tipsbaby #babymalaysia
+```

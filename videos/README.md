@@ -34,6 +34,7 @@ Video tips penjagaan baby dalam bentuk animasi, format **menegak 1080×1920 (9:1
 | 26 | Baby asyik meneran & mengeras: sembelit ke? (ElevenLabs, zon selamat TikTok) | 64 saat | `output/26-baby-meneran.mp4` |
 | 27 | Baby meragam, perut keras? Cuba urut I-L-U (affiliate Mamz Oil, klip produk sebenar + ulasan pembeli) | 88 saat | `output/27-urut-perut-mamz.mp4` |
 | 28 | Baby sedu, letak benang kat dahi? (ElevenLabs, zon selamat TikTok) | 65 saat | `output/28-baby-sedu.mp4` |
+| 29 | Bedung ketat supaya kaki baby lurus? (ElevenLabs, zon selamat TikTok) | 63 saat | `output/29-bedung-kaki-lurus.mp4` |
 
 ## Cara ia dibina
 
