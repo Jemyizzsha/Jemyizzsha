@@ -944,3 +944,39 @@ Follow @infosicomel untuk tips baby setiap hari.
 
 #infosicomel #bedungbaby #carabedung #petuaorangtua #penjagaanbayi #bayibarulahir #ibubaru #parentingmalaysia #tipsbaby #babymalaysia
 ```
+
+## 30 — Pam Dapat Sikit Je? Belum Tentu Susu Tak Cukup! (affiliate Double-Lact)
+
+```
+Pam lama-lama, dapat sikit je? 😭 Belum tentu susu tak cukup tau!
+
+🍼 HASIL PAM BUKAN UKURAN TERBAIK
+Nak tahu baby cukup susu atau tak, tengok baby, bukan botol pam.
+
+✅ TANDA BABY CUKUP SUSU
+💧 6+ lampin basah sehari
+⚖️ Berat naik
+😌 Tenang lepas menyusu
+
+🔑 KUNCI UTAMA
+🤱 Susukan / pam dengan kerap. Makin kerap dikosongkan, makin banyak susu dihasilkan.
+👄 Pelekatan betul
+😴 Cukup rehat
+💧 Minum air secukupnya
+
+🤱 Ramai mama juga cari makanan tambahan untuk ibu menyusu, macam Double-Lact. Ada fenugreek, moringa & habbatus sauda. Ikut label: 1 sachet, 2 hari sekali, lepas makan.
+
+⚠️ INGAT YA
+• Bukan pengganti menyusu kerap
+• Tak sesuai untuk ibu mengandung
+• Ada alahan atau ambil ubat diabetes? Tanya doktor dulu
+
+👩‍⚕️ Jumpa doktor kalau lampin basah makin kurang atau berat baby tak naik.
+
+🛒 Nak cuba? Tekan beg kuning!
+Follow @infosicomel untuk tips baby setiap hari.
+
+ℹ️ Info umum sahaja. Jika ragu-ragu, rujuk doktor. Video ini mengandungi pautan affiliate.
+
+#infosicomel #ibumenyusu #susubadan #breastfeeding #exclusivepumping #ibubaru #parentingmalaysia #tipsbaby #ad #affiliate
+```
