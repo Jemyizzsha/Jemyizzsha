@@ -980,3 +980,35 @@ Follow @infosicomel untuk tips baby setiap hari.
 
 #infosicomel #ibumenyusu #susubadan #breastfeeding #exclusivepumping #ibubaru #parentingmalaysia #tipsbaby #ad #affiliate
 ```
+
+## 31 — Rantai & Gelang Manik Kat Baby? Comel, Tapi Bahaya!
+
+```
+Pakaikan rantai atau gelang manik kat baby? 😍 Comel… tapi boleh bahaya ⚠️
+
+📢 AMARAN FDA (badan ubat Amerika)
+Rantai & gelang tumbuh gigi boleh buat baby:
+😵 Tercekik
+⚠️ Terjerut
+
+💔 KES SEBENAR
+• Kanak-kanak 18 bulan meninggal dunia, terjerut rantai masa tidur
+• Baby 7 bulan tercekik manik gelang, dimasukkan ke hospital
+
+Manik kecil, kalau putus, boleh masuk mulut 👄
+
+📸 NAK PAKAI UNTUK BERGAMBAR?
+✅ Tanggalkan lepas tu
+🚫 Jangan biar baby tidur dengan rantai atau gelang
+
+🦷 GUSI GATAL?
+⭕ Bagi teething ring getah keras
+👆 Urut gusi baby dengan jari yang bersih
+
+Baby korang pernah pakai gelang? Komen "gelang" 👇
+Follow @infosicomel untuk tips baby setiap hari.
+
+ℹ️ Info umum sahaja. Jika ragu-ragu, rujuk doktor.
+
+#infosicomel #keselamatanbayi #gelangbaby #tumbuhgigi #petuaorangtua #penjagaanbayi #ibubaru #parentingmalaysia #tipsbaby #babymalaysia
+```

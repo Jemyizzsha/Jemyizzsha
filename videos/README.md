@@ -36,6 +36,7 @@ Video tips penjagaan baby dalam bentuk animasi, format **menegak 1080×1920 (9:1
 | 28 | Baby sedu, letak benang kat dahi? (ElevenLabs, zon selamat TikTok) | 65 saat | `output/28-baby-sedu.mp4` |
 | 29 | Bedung ketat supaya kaki baby lurus? (ElevenLabs, zon selamat TikTok) | 63 saat | `output/29-bedung-kaki-lurus.mp4` |
 | 30 | Pam dapat sikit je? Belum tentu susu tak cukup! (affiliate Double-Lact, klip produk sebenar) | 66 saat | `output/30-tambah-susu-double-lact.mp4` |
+| 31 | Rantai & gelang manik kat baby? Comel, tapi bahaya! (ElevenLabs, zon selamat TikTok) | 47 saat | `output/31-gelang-rantai-baby.mp4` |
 
 ## Cara ia dibina
 
