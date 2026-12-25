@@ -1012,3 +1012,38 @@ Follow @infosicomel untuk tips baby setiap hari.
 
 #infosicomel #keselamatanbayi #gelangbaby #tumbuhgigi #petuaorangtua #penjagaanbayi #ibubaru #parentingmalaysia #tipsbaby #babymalaysia
 ```
+
+## 32 — Sapu Bawang Kat Ubun-Ubun Baby?
+
+```
+Baby selsema, terus sapu bawang kat ubun-ubun? 🧅 Ramai buat ni… tapi tunggu dulu ✋
+
+👶 UBUN-UBUN TU APA?
+Bahagian lembut kat kepala baby. Normal, boleh disentuh & dicuci perlahan-lahan. Cuma jangan tekan.
+
+🤔 BAWANG SEMBUHKAN SELSEMA / DEMAM?
+Belum ada kajian yang buktikan.
+
+😣 Kulit baby lebih nipis & senang merengsa.
+
+⚠️ BAWANG PUTIH MENTAH LAGI BAHAYA
+Ada kes di Malaysia: baby 3 bulan melecur kulit, 6 jam lepas kakinya disapu bawang putih 🔥
+
+KALAU NAK GUNA JUGA:
+🧄 Elak bawang putih
+🩹 Jangan tutup dengan plaster / lampin
+🛑 Berhenti terus kalau kulit merah / melepuh
+
+👀 LEBIH PENTING, TENGOK UBUN-UBUN
+⬇️ Cekung → mungkin kurang air
+⬆️ Membonjol masa baby tenang
+🤒 Ada demam & lemah
+🏥 Terus ke klinik!
+
+Korang pernah sapu bawang kat baby? Komen "bawang" 🧅👇
+Follow @infosicomel untuk tips baby setiap hari.
+
+ℹ️ Info umum sahaja. Jika ragu-ragu, rujuk doktor.
+
+#infosicomel #ubunubun #babyselsema #petuaorangtua #penjagaanbayi #bayibarulahir #ibubaru #parentingmalaysia #tipsbaby #babymalaysia
+```
