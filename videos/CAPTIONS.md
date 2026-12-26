@@ -1078,3 +1078,33 @@ Follow @infosicomel untuk tips baby setiap hari.
 
 #infosicomel #mandibaby #petuaorangtua #penjagaanbayi #bayibarulahir #ibubaru #parentingmalaysia #tipsbaby #babymalaysia #rutintidur
 ```
+
+## 34 — Mata Baby Nampak Juling, Normal Ke?
+
+```
+Mata baby nampak juling? 👀 Jangan panik dulu!
+
+🍼 Bulan-bulan awal, mata baby memang kadang-kadang bergerak tak seiring. Otot mata & otak masih belajar bekerjasama.
+🎂 Biasanya sekitar umur 4 bulan, mata dah boleh bergerak sama-sama.
+
+😮 JULING PALSU
+Ada baby nampak juling padahal mata lurus, sebab batang hidung lebar atau lipatan kulit kat bucu mata.
+
+📸 CARA SEMAK
+Ambil gambar dengan flash. Pantulan cahaya kat tempat yang sama pada kedua-dua mata = biasanya okey.
+
+👩‍⚕️ JUMPA DOKTOR MATA KALAU
+• Masih juling lepas umur 3–4 bulan
+• Juling lebih dari beberapa saat
+• Juling tiba-tiba
+• Anak mata nampak putih dalam beberapa gambar flash → cepat-cepat jumpa doktor!
+
+🩺 Rawatan awal penting untuk elak penglihatan rosak kekal.
+
+Baby korang pernah nampak juling? Komen "juling" 👇
+Follow @infosicomel untuk tips baby setiap hari.
+
+ℹ️ Info umum sahaja. Jika ragu-ragu, rujuk doktor.
+
+#infosicomel #matajuling #matababy #penjagaanbayi #bayibarulahir #ibubaru #parentingmalaysia #tipsbaby #babymalaysia #kesihatanbayi
+```

@@ -39,6 +39,7 @@ Video tips penjagaan baby dalam bentuk animasi, format **menegak 1080×1920 (9:1
 | 31 | Rantai & gelang manik kat baby? Comel, tapi bahaya! (ElevenLabs, zon selamat TikTok) | 47 saat | `output/31-gelang-rantai-baby.mp4` |
 | 32 | Sapu bawang kat ubun-ubun baby? (ElevenLabs, zon selamat TikTok) | 66 saat | `output/32-bawang-ubun-ubun.mp4` |
 | 33 | Mandi malam, nanti baby selsema? (ElevenLabs, zon selamat TikTok) | 59 saat | `output/33-mandi-malam.mp4` |
+| 34 | Mata baby nampak juling, normal ke? (ElevenLabs, zon selamat TikTok) | 65 saat | `output/34-mata-juling.mp4` |
 
 ## Cara ia dibina
 
