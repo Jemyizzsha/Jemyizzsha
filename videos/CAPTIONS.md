@@ -1047,3 +1047,34 @@ Follow @infosicomel untuk tips baby setiap hari.
 
 #infosicomel #ubunubun #babyselsema #petuaorangtua #penjagaanbayi #bayibarulahir #ibubaru #parentingmalaysia #tipsbaby #babymalaysia
 ```
+
+## 33 — Mandi Malam, Nanti Baby Selsema?
+
+```
+Mandikan baby waktu malam, nanti selsema? 🌙🤧 Ramai percaya ni… tapi sebenarnya?
+
+🦠 Selsema berpunca dari VIRUS, bukan sebab mandi malam atau rambut basah.
+
+✅ Jadi baby boleh je mandi waktu malam! Ramai mama jadikan mandi air suam sebahagian rutin sebelum tidur 😴
+
+💡 YANG PENTING
+🌡️ Air suam, bukan panas
+💪 Uji dulu dengan siku / pergelangan tangan
+🏠 Bilik tak sejuk
+⏱️ Mandi sekejap
+🧺 Terus lap kering & pakaikan baju
+
+📅 Tak perlu mandi setiap hari pun. Tahun pertama, 3x seminggu dah memadai. Terlalu kerap boleh buat kulit kering.
+
+🧽 Tali pusat belum tertanggal? Cukup lap dengan span.
+
+⚠️ PALING PENTING
+Jangan tinggalkan baby seorang diri dalam air, walaupun sekejap!
+
+Korang mandikan baby pagi ke malam? Komen "pagi" atau "malam" 👇
+Follow @infosicomel untuk tips baby setiap hari.
+
+ℹ️ Info umum sahaja. Jika ragu-ragu, rujuk doktor.
+
+#infosicomel #mandibaby #petuaorangtua #penjagaanbayi #bayibarulahir #ibubaru #parentingmalaysia #tipsbaby #babymalaysia #rutintidur
+```
