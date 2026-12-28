@@ -1108,3 +1108,36 @@ Follow @infosicomel untuk tips baby setiap hari.
 
 #infosicomel #matajuling #matababy #penjagaanbayi #bayibarulahir #ibubaru #parentingmalaysia #tipsbaby #babymalaysia #kesihatanbayi
 ```
+
+## 35 — Sapu Madu Kat Lidah Baby Baru Lahir?
+
+```
+Sapu madu kat lidah baby baru lahir? 🍯👶 Ramai buat ni… tapi tahu tak risikonya?
+
+🦠 Madu boleh mengandungi spora bakteria yang menyebabkan BOTULISME BAYI.
+Usus baby bawah setahun belum cukup matang untuk melawan spora ni. Spora boleh membiak & keluarkan toksin yang lemahkan otot.
+
+🚫 Doktor nasihat: JANGAN bagi madu pada baby bawah umur 1 tahun.
+• Walaupun sikit
+• Termasuk sapu kat puting atau pacifier
+
+🤲 Nak teruskan tahnik? Elakkan madu, dan bincang dulu dengan doktor atau jururawat cara yang selamat.
+
+👀 TANDA PERLU DIPERHATI
+• Sembelit
+• Susah menyusu
+• Tangisan lemah
+• Badan lembik
+• Kepala tak boleh tegak
+🏥 Nampak tanda-tanda ni? Terus bawa baby ke hospital!
+
+🎂 Lepas umur setahun, barulah boleh perkenalkan madu.
+
+📤 Share kat keluarga yang baru dapat baby!
+Komen "madu" kalau korang baru tahu 👇
+Follow @infosicomel untuk tips baby setiap hari.
+
+ℹ️ Info umum sahaja. Jika ragu-ragu, rujuk doktor.
+
+#infosicomel #madu #botulisme #tahnik #bayibarulahir #penjagaanbayi #ibubaru #parentingmalaysia #tipsbaby #petuaorangtua
+```
