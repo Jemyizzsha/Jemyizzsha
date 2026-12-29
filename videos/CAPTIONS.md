@@ -1141,3 +1141,39 @@ Follow @infosicomel untuk tips baby setiap hari.
 
 #infosicomel #madu #botulisme #tahnik #bayibarulahir #penjagaanbayi #ibubaru #parentingmalaysia #tipsbaby #petuaorangtua
 ```
+
+## 36 — Baby Tak Boleh Kena Kipas / Aircond?
+
+```
+Baby tak boleh kena kipas atau aircond, nanti masuk angin? 🌬️❄️ Ramai pesan macam ni… tapi sebenarnya?
+
+✅ Kipas & aircond boleh je guna!
+🥵 Yang perlu dielak: baby TERLALU PANAS. Panas berlebihan dikaitkan dengan risiko SIDS (Sindrom Kematian Mengejut Bayi).
+
+💡 Senang je: bilik selesa untuk mama → biasanya selesa untuk baby.
+
+🌀 KIPAS
+• Jangan halakan terus ke baby
+• Guna mod pusing, biar udara beredar
+
+❄️ AIRCOND
+• Jangan terlalu sejuk
+• Angin jangan terus kena baby
+
+👕 Baju tak perlu tebal-tebal. Cukup +1 lapis dari apa yang mama pakai.
+
+🫶 Nak tahu baby panas atau sejuk? Rasa dada / belakang leher, bukan tangan atau kaki. Tangan & kaki baby memang selalu rasa sejuk.
+
+🥵 TANDA TERLALU PANAS
+• Berpeluh
+• Dada panas
+• Kulit kemerahan
+🩺 Baby nampak tak sihat atau demam? Jumpa doktor.
+
+Rumah korang, kipas ke aircond? Komen "kipas" atau "aircond" 👇
+Follow @infosicomel untuk tips baby setiap hari.
+
+ℹ️ Info umum sahaja. Jika ragu-ragu, rujuk doktor.
+
+#infosicomel #petuaorangtua #masukangin #tidurbaby #penjagaanbayi #bayibarulahir #ibubaru #parentingmalaysia #tipsbaby #babymalaysia
+```

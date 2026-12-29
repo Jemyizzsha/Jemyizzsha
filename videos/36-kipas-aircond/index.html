@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<title>info sicomel — Baby Tak Boleh Kena Kipas / Aircond?</title>
+<!-- DURATION: 72.6 -->
+<!-- Suara: ElevenLabs (Syalala, eleven_v4), take A + outro dari take A video 23. Masa animasi ikut cap masa perkataan ElevenLabs.
+     Susun atur ikut zon selamat TikTok: semua isi dalam x 64–940, y 170–1440 (semak: node check-safe.js 36-kipas-aircond) -->
+<link rel="stylesheet" href="../assets/common.css">
+<link rel="stylesheet" href="../assets/safezone.css">
+<style>
+  .s1 .bg{background:linear-gradient(170deg,#D6EEFB,#F2FAFF 55%,#FFF4E8)}
+  .s2 .bg{background:linear-gradient(170deg,#DDF5EA,#FFF8EE 70%)}
+  .s3 .bg{background:linear-gradient(170deg,#FFE3E0,#FFF8EE 70%)}
+  .s4 .bg{background:linear-gradient(170deg,#FFF0C9,#FFF8EE 70%)}
+  .s5 .bg{background:linear-gradient(170deg,#DDF1FB,#FFF8EE 70%)}
+  .s6 .bg{background:linear-gradient(170deg,#E3ECFF,#FFF8EE 70%)}
+  .s7 .bg{background:linear-gradient(170deg,#EFE3FF,#FFF8EE 70%)}
+  .s8 .bg{background:linear-gradient(170deg,#FFF0C9,#FFF8EE 70%)}
+  .s9 .bg{background:linear-gradient(170deg,#FFE3E0,#FFF8EE 70%)}
+  .s10 .bg{background:linear-gradient(170deg,#DDF1FB,#E7E3FF 70%)}
+  .s11 .bg{background:linear-gradient(170deg,#D6EEFB,#FFE6EF 65%,#FFF4E8)}
+
+  .title{font:700 76px/1.1 Fredoka,"Noto Color Emoji";text-align:center}
+  .title em{font-style:normal;color:#3E8FCB}
+  .heading{margin-top:0;font-size:62px;text-align:center}
+  .heading em{font-style:normal;color:#3E8FCB}
+  .chip{display:inline-block;background:#fff;border-radius:40px;padding:16px 30px;font:700 44px/1.1 Fredoka,"Noto Color Emoji";box-shadow:0 8px 20px rgba(120,80,100,.1)}
+  .chips{display:flex;flex-wrap:wrap;justify-content:center;gap:18px;margin-top:26px;width:100%}
+  .card{font-size:46px;line-height:1.12}
+  .card.warn{background:#FFF0EF;border:4px solid #F0605D;color:#B8322F}
+  .card.warn .ic{background:#FFD8D4}
+  .card.okc{background:#EFFAF4;border:4px solid #3FB58A}
+  .card.okc .ic{background:#CFF1E3}
+  .cards{margin-top:30px;gap:20px;width:100%}
+  .nope{margin-top:26px;background:#E04848;color:#fff;border-radius:44px;padding:18px 40px;font:700 54px/1.12 Fredoka,"Noto Color Emoji";box-shadow:0 14px 0 rgba(0,0,0,.12);text-align:center}
+  .okp{margin-top:26px;background:#3FB58A;color:#fff;border-radius:44px;padding:18px 40px;font:700 54px/1.12 Fredoka,"Noto Color Emoji";box-shadow:0 14px 0 rgba(0,0,0,.1);text-align:center}
+  .purp{background:#8C6CD6}
+  .disk{position:relative;border-radius:50%;background:#fff;box-shadow:0 14px 30px rgba(120,80,100,.12);display:grid;place-items:center}
+  .bigE{font:160px/1 "Noto Color Emoji"}
+  .tag{position:absolute;font:96px/1 "Noto Color Emoji"}
+  .bob2{animation:bob2 1.4s ease-in-out infinite}
+  @keyframes bob2{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+  .spin{display:inline-block;animation:spin 1.2s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .sway{display:inline-block;animation:sway 2.4s ease-in-out infinite}
+  @keyframes sway{0%,100%{transform:rotate(-28deg)}50%{transform:rotate(28deg)}}
+  .wind{position:absolute;font:64px/1 "Noto Color Emoji";animation:wind 1.8s ease-out infinite}
+  @keyframes wind{0%{transform:translateX(0);opacity:0}20%{opacity:1}100%{transform:translateX(120px);opacity:0}}
+
+  .s1 .disk{width:400px;height:400px;margin-top:30px}
+  .s2 .disk{width:340px;height:340px;margin-top:28px}
+  .s3 .disk{width:300px;height:300px;margin-top:28px}
+  .s3 .sub{margin-top:18px;font:600 38px/1.3 Nunito;opacity:.7;text-align:center}
+  .duo{display:flex;gap:24px;margin-top:30px;width:100%;justify-content:center;align-items:center}
+  .duo .disk{width:270px;height:270px}
+  .duo .bigE{font-size:130px}
+  .duo .eq{font:700 80px/1 Fredoka;color:#3FB58A}
+  .pn{flex:1;background:#fff;border-radius:40px;padding:26px 14px;text-align:center;box-shadow:0 10px 26px rgba(120,80,100,.1)}
+  .pn .e{font:130px/1 "Noto Color Emoji"}
+  .pn .h{font:700 42px/1.15 Fredoka,"Noto Color Emoji";margin-top:16px}
+  .pn.good{border:5px solid #3FB58A}.pn.good .h{color:#2E8F6A}
+  .pn.bad{border:5px solid #F0605D}.pn.bad .h{color:#B8322F}
+  .s5 .disk,.s6 .disk{width:300px;height:300px;margin-top:24px}
+  .s5 .card,.s6 .card{font-size:44px;padding:16px 28px 16px 16px}
+  .s7 .layer{display:flex;gap:30px;margin-top:30px;align-items:flex-end}
+  .s7 .col{background:#fff;border-radius:40px;padding:24px 30px;text-align:center;box-shadow:0 10px 26px rgba(120,80,100,.1)}
+  .s7 .col .e{font:110px/1.05 "Noto Color Emoji"}
+  .s7 .col .h{font:700 40px/1.1 Fredoka;margin-top:12px}
+  .s7 .col.b{border:5px solid #3FB58A}
+  .s9 .cards{gap:16px}
+  .cbox{margin-top:36px;width:100%;background:#fff;border-radius:40px;padding:26px 30px;box-shadow:0 12px 30px rgba(120,80,100,.14);display:flex;align-items:center;gap:22px}
+  .cbox .av{flex:none;width:90px;height:90px;border-radius:50%;background:#FFD6E2;display:grid;place-items:center;font:56px/1 "Noto Color Emoji"}
+  .cbox .t{font:700 44px/1.2 Fredoka,"Noto Color Emoji"}
+  .cbox .t small{display:block;font:600 32px/1.3 Nunito;opacity:.55}
+
+  .s11 .babyWrap{width:380px;height:380px;margin-top:0}
+  .s11 .circle{background:#D9E8FF}
+  .bigt{font:700 60px/1.14 Fredoka,"Noto Color Emoji";text-align:center;margin-top:30px}
+  .bigt b{color:#3E8FCB}
+  .s11 .outroLogo{margin-top:26px}
+  .s11 .outroLogo img{width:430px}
+  .cta{margin-top:22px;background:#DC6B8C;color:#fff;border-radius:60px;padding:22px 40px;font:600 40px/1.2 Fredoka,"Noto Color Emoji";text-align:center;box-shadow:0 14px 30px rgba(220,107,140,.35)}
+  .disc{margin-top:22px;font:600 30px/1.35 Nunito;opacity:.6;text-align:center;max-width:780px}
+</style>
+</head>
+<body class="tt">
+<div id="stage">
+  <div class="brand"><img class="ic" src="../assets/logo/icon-round.png"><img class="wm" src="../assets/logo/wordmark.png"></div>
+
+  <!-- [1] 0 – 8.0  Hook -->
+  <section class="scene s1" style="animation-delay:-.6s,8s">
+    <div class="bg"></div>
+    <div class="content">
+      <div class="title pop" style="animation-delay:0s">Baby tak boleh kena<br><em>kipas / aircond?</em> 🌬️</div>
+      <div class="disk pop" style="animation-delay:.4s"><span class="bigE"><span class="spin">🌀</span></span><span class="tag bob2" style="right:-24px;top:-6px">❄️</span><span class="tag bob2" style="left:-24px;bottom:10px">👶</span></div>
+      <div class="chips">
+        <div class="chip pop" style="animation-delay:2.88s">😮‍💨 "Nanti masuk angin…"</div>
+        <div class="chip pop" style="animation-delay:4s">🙋‍♀️ Ramai pesan macam ni</div>
+      </div>
+      <div class="okp purp pop" style="animation-delay:5.84s">Tapi sebenarnya… 🤔</div>
+    </div>
+  </section>
+
+  <!-- [2] 8.0 – 14.2  Boleh guna -->
+  <section class="scene s2" style="animation-delay:8s,14.2s">
+    <div class="bg"></div>
+    <div class="content">
+      <div class="okp pop" style="animation-delay:8.04s;margin-top:0">✅ Kipas &amp; aircond<br>boleh je guna!</div>
+      <div class="disk pop" style="animation-delay:8.5s"><span class="bigE bob2">😴</span></div>
+      <div class="nope pop" style="animation-delay:12.64s">🥵 Yang perlu dielak:<br>baby terlalu panas</div>
+    </div>
+  </section>
+
+  <!-- [3] 14.2 – 21.0  SIDS -->
+  <section class="scene s3" style="animation-delay:14.2s,21s">
+    <div class="bg"></div>
+    <div class="content">
+      <div class="heading up" style="animation-delay:14.3s">Panas <em style="color:#E04848">berlebihan</em> 🔥</div>
+      <div class="disk pop" style="animation-delay:14.8s"><span class="bigE bob2">🌡️</span></div>
+      <div class="nope pop" style="animation-delay:16.8s">⚠️ Dikaitkan dengan<br>risiko SIDS</div>
+      <div class="sub up" style="animation-delay:17.3s">(Sindrom Kematian Mengejut Bayi)</div>
+    </div>
+  </section>
+
+  <!-- [4] 21.0 – 26.6  Selesa mama = selesa baby -->
+  <section class="scene s4" style="animation-delay:21s,26.6s">
+    <div class="bg"></div>
+    <div class="content">
+      <div class="heading up" style="animation-delay:21.12s">Senang je! 💡</div>
+      <div class="duo">
+        <div class="disk pop" style="animation-delay:22.8s"><span class="bigE">👩</span></div>
+        <div class="eq pop" style="animation-delay:24.16s">=</div>
+        <div class="disk pop" style="animation-delay:24.16s"><span class="bigE">👶</span></div>
+      </div>
+      <div class="okp pop" style="animation-delay:24.4s">Selesa untuk mama →<br>biasanya selesa untuk baby 😊</div>
+    </div>
+  </section>
+
+  <!-- [5] 26.6 – 33.25  Kipas -->
+  <section class="scene s5" style="animation-delay:26.6s,33.25s">
+    <div class="bg"></div>
+    <div class="content">
+      <div class="heading up" style="animation-delay:26.72s">Guna <em>kipas?</em></div>
+      <div class="disk pop" style="animation-delay:27s"><span class="bigE"><span class="sway"><span class="spin">🌀</span></span></span></div>
+      <div class="cards">
+        <div class="card warn left" style="animation-delay:27.76s"><span class="ic">🚫</span>Jangan halakan terus ke baby</div>
+        <div class="card okc left" style="animation-delay:29.76s"><span class="ic">🔄</span>Guna mod pusing</div>
+        <div class="card okc left" style="animation-delay:31.44s"><span class="ic">💨</span>Biar udara beredar</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- [6] 33.25 – 38.45  Aircond -->
+  <section class="scene s6" style="animation-delay:33.25s,38.45s">
+    <div class="bg"></div>
+    <div class="content">
+      <div class="heading up" style="animation-delay:33.36s">Guna <em>aircond?</em></div>
+      <div class="disk pop" style="animation-delay:33.6s"><span class="bigE bob2">❄️</span></div>
+      <div class="cards">
+        <div class="card warn left" style="animation-delay:34.36s"><span class="ic">🥶</span>Jangan terlalu sejuk</div>
+        <div class="card warn left" style="animation-delay:36.08s"><span class="ic">🚫</span>Angin jangan terus kena baby</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- [7] 38.45 – 43.9  Baju -->
+  <section class="scene s7" style="animation-delay:38.45s,43.9s">
+    <div class="bg"></div>
+    <div class="content">
+      <div class="heading up" style="animation-delay:38.56s">Baju tak perlu<br><em>tebal-tebal</em> 👕</div>
+      <div class="layer">
+        <div class="col pop" style="animation-delay:40.64s"><div class="e">👚</div><div class="h">Mama</div></div>
+        <div class="col b pop" style="animation-delay:41.36s"><div class="e">👚<br>➕</div><div class="h">Baby</div></div>
+      </div>
+      <div class="okp pop" style="animation-delay:41.92s">Cukup +1 lapis dari mama</div>
+    </div>
+  </section>
+
+  <!-- [8] 43.9 – 53.25  Cara rasa -->
+  <section class="scene s8" style="animation-delay:43.9s,53.25s">
+    <div class="bg"></div>
+    <div class="content">
+      <div class="heading up" style="animation-delay:44s">Baby panas<br>atau sejuk? 🤔</div>
+      <div class="duo">
+        <div class="pn good pop" style="animation-delay:46.16s"><div class="e">🫶</div><div class="h">✅ Rasa dada / belakang leher</div></div>
+        <div class="pn bad pop" style="animation-delay:48.36s"><div class="e">🖐️</div><div class="h">❌ Bukan tangan / kaki</div></div>
+      </div>
+      <div class="chips"><div class="chip pop" style="animation-delay:50.32s">🧊 Tangan &amp; kaki memang selalu sejuk</div></div>
+    </div>
+  </section>
+
+  <!-- [9] 53.25 – 62.85  Tanda terlalu panas -->
+  <section class="scene s9" style="animation-delay:53.25s,62.85s">
+    <div class="bg"></div>
+    <div class="content">
+      <div class="heading up" style="animation-delay:53.36s">Tanda baby<br><em style="color:#E04848">terlalu panas</em> 🥵</div>
+      <div class="cards">
+        <div class="card warn left" style="animation-delay:55.48s"><span class="ic">💦</span>Berpeluh</div>
+        <div class="card warn left" style="animation-delay:56.4s"><span class="ic">🔥</span>Dada panas</div>
+        <div class="card warn left" style="animation-delay:57.6s"><span class="ic">🍅</span>Kulit kemerahan</div>
+      </div>
+      <div class="okp purp pop" style="animation-delay:59.04s">🩺 Tak sihat / demam?<br>Jumpa doktor</div>
+    </div>
+  </section>
+
+  <!-- [10] 62.85 – 67.85  Komen -->
+  <section class="scene s10" style="animation-delay:62.85s,67.85s">
+    <div class="bg"></div>
+    <div class="content">
+      <div class="heading up" style="animation-delay:62.96s">Rumah korang,<br><em>kipas ke aircond?</em> 🏠</div>
+      <div class="duo">
+        <div class="disk pop" style="animation-delay:63.96s"><span class="bigE"><span class="spin">🌀</span></span></div>
+        <div class="disk pop" style="animation-delay:64.64s"><span class="bigE">❄️</span></div>
+      </div>
+      <div class="cbox pop" style="animation-delay:65.44s"><span class="av">💬</span><span class="t">Komen "kipas" atau "aircond" 👇<small>Tambah komen…</small></span></div>
+    </div>
+  </section>
+
+  <!-- [11] 67.85 – 72.6  Outro -->
+  <section class="scene s11" style="animation-delay:67.85s,199s">
+    <div class="bg"></div>
+    <div class="content">
+      <div class="babyWrap pop" style="animation-delay:67.95s">
+        <div class="circle bob" data-baby='{"eyes":"happy","mouth":"smile","headAnim":"tilt","suit":"#A8D8F5"}'></div>
+        <div class="deco" style="left:-10px;top:100px"><span class="heartUp" style="display:inline-block;animation-delay:68.3s">🌀</span></div>
+        <div class="deco" style="right:0;top:50px"><span class="heartUp" style="display:inline-block;animation-delay:69s">❄️</span></div>
+      </div>
+      <div class="bigt up" style="animation-delay:68.1s">Kipas / aircond? <b>Boleh!</b><br>Elak terlalu panas 🥵</div>
+      <div class="outroLogo pop" style="animation-delay:68.4s"><img class="bob" src="../assets/logo/wordmark.png"></div>
+      <div class="cta up" style="animation-delay:68.7s">Follow untuk tips baby setiap hari! 👶</div>
+      <div class="disc up" style="animation-delay:69.2s">Info umum sahaja. Jika ragu-ragu, rujuk doktor.</div>
+    </div>
+  </section>
+</div>
+
+<script src="../assets/baby.js"></script>
+<script>
+  document.querySelectorAll('[data-baby]').forEach(el => el.innerHTML = baby(JSON.parse(el.dataset.baby)));
+  const decoColors = {s1:'#A8D8F5', s2:'#9FE0C4', s3:'#FFB0A8', s4:'#FFD27A', s5:'#A8D8F5', s6:'#B8C8FF', s7:'#C9B8FF', s8:'#FFD27A', s9:'#FFB0A8', s10:'#A8D8F5', s11:'#A8D8F5'};
+  for (const [cls, col] of Object.entries(decoColors)) decorate(document.querySelector('.' + cls + ' .bg'), col);
+</script>
+</body>
+</html>

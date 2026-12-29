@@ -41,6 +41,7 @@ Video tips penjagaan baby dalam bentuk animasi, format **menegak 1080×1920 (9:1
 | 33 | Mandi malam, nanti baby selsema? (ElevenLabs, zon selamat TikTok) | 59 saat | `output/33-mandi-malam.mp4` |
 | 34 | Mata baby nampak juling, normal ke? (ElevenLabs, zon selamat TikTok) | 65 saat | `output/34-mata-juling.mp4` |
 | 35 | Sapu madu kat lidah baby baru lahir? (ElevenLabs, zon selamat TikTok) | 60 saat | `output/35-madu-baby.mp4` |
+| 36 | Baby tak boleh kena kipas / aircond? (ElevenLabs, zon selamat TikTok) | 73 saat | `output/36-kipas-aircond.mp4` |
 
 ## Cara ia dibina
 
