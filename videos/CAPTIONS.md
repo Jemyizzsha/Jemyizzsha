@@ -1177,3 +1177,39 @@ Follow @infosicomel untuk tips baby setiap hari.
 
 #infosicomel #petuaorangtua #masukangin #tidurbaby #penjagaanbayi #bayibarulahir #ibubaru #parentingmalaysia #tipsbaby #babymalaysia
 ```
+
+## 37 — Baby Asyik Bersin, Selsema Ke?
+
+```
+Baby asyik bersin? 🤧 Mesti risau, selsema ke? Tenang dulu!
+
+✨ Bersin sebenarnya REFLEKS SEMULA JADI, cara baby bersihkan hidung.
+👃 Saluran hidung baby kecil, jadi senang tersumbat dengan lendir atau habuk. Bau kuat pun boleh buat baby bersin.
+
+✅ Bersin tapi masih aktif, menyusu macam biasa & tak demam? Biasanya okey!
+
+👃 HIDUNG TERSUMBAT?
+1️⃣ Titis air garam (saline)
+2️⃣ Sedut perlahan dengan penyedut hidung
+⏰ Paling elok buat sebelum menyusu
+
+👩‍⚕️ JUMPA DOKTOR KALAU BERSIN DISERTAI
+• Batuk
+• Demam
+• Susah menyusu
+• Baby nampak lemah
+
+🌡️ Baby bawah 3 bulan, suhu 38°C ke atas? Terus jumpa doktor!
+
+🚨 KECEMASAN, TERUS KE HOSPITAL
+• Nafas laju
+• Dada tertarik ke dalam
+• Bibir kebiruan
+
+Baby korang kuat bersin tak? Komen "bersin" kalau sama 👇
+Follow @infosicomel untuk tips baby setiap hari.
+
+ℹ️ Info umum sahaja. Jika ragu-ragu, rujuk doktor.
+
+#infosicomel #babybersin #selsemababy #perangaibaby #bayibarulahir #penjagaanbayi #ibubaru #parentingmalaysia #tipsbaby #babymalaysia
+```
