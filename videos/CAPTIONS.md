@@ -1213,3 +1213,34 @@ Follow @infosicomel untuk tips baby setiap hari.
 
 #infosicomel #babybersin #selsemababy #perangaibaby #bayibarulahir #penjagaanbayi #ibubaru #parentingmalaysia #tipsbaby #babymalaysia
 ```
+
+## 38 — Korek Telinga Baby Guna Cotton Bud?
+
+```
+Korek telinga baby guna cotton bud lepas mandi? 👂 Ramai buat… tapi doktor TAK galakkan!
+
+🛡️ Tahi telinga sebenarnya PELINDUNG. Telinga boleh bersihkan diri sendiri, tahi telinga akan bergerak keluar perlahan-lahan.
+
+😱 COTTON BUD BOLEH
+• Tolak tahi telinga lebih ke dalam
+• Buat tersumbat
+• Cederakan gegendang telinga kalau masuk terlalu dalam
+
+📊 Satu kajian di Amerika anggarkan purata 34 kanak-kanak SEHARI dirawat di kecemasan sebab kecederaan cotton bud.
+
+✅ CARA BETUL
+• Lepas mandi, lap bahagian LUAR telinga je dengan tuala kecil yang lembap
+• Jangan masukkan apa-apa ke dalam lubang telinga
+
+👩‍⚕️ JUMPA DOKTOR KALAU
+• Tahi telinga banyak sampai tersumbat
+• Ada cecair keluar dari telinga
+• Baby macam tak dengar
+
+Korang masih guna cotton bud? Komen jujur, "ya" atau "tak" 👇
+Follow @infosicomel untuk tips baby setiap hari.
+
+ℹ️ Info umum sahaja. Jika ragu-ragu, rujuk doktor.
+
+#infosicomel #cottonbud #telingababy #tahitelinga #penjagaanbayi #bayibarulahir #ibubaru #parentingmalaysia #tipsbaby #babymalaysia
+```
