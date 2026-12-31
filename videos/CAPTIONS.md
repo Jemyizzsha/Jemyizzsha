@@ -1244,3 +1244,39 @@ Follow @infosicomel untuk tips baby setiap hari.
 
 #infosicomel #cottonbud #telingababy #tahitelinga #penjagaanbayi #bayibarulahir #ibubaru #parentingmalaysia #tipsbaby #babymalaysia
 ```
+
+## 39 — Baby Tak Sedawa Lepas Susu?
+
+```
+Baby tak sedawa lepas susu? 🍼 Kena tepuk sampai sedawa ke? Jom tengok!
+
+💨 Sedawa bantu keluarkan angin yang tertelan masa menyusu.
+
+⏰ BILA NAK SEDAWAKAN
+• Susu botol: setiap 60–90 ml
+• Susu badan: masa tukar belah
+• Ada baby susu badan yang tak banyak telan angin, mungkin tak perlu sedawa pun
+
+👶 3 POSISI
+1️⃣ Tegak, kepala atas bahu
+2️⃣ Duduk atas riba, sokong dada & kepala
+3️⃣ Meniarap atas riba, kepala lebih tinggi dari dada
+👋 Tepuk / gosok belakang perlahan-lahan
+
+🤔 Dah cuba beberapa minit tapi tak sedawa? Tak apa, sambung menyusu. Tak semua baby sedawa setiap kali.
+⬆️ Lepas menyusu, biar baby tegak 10–15 minit.
+
+✅ Gumoh sikit-sikit biasanya normal.
+🚨 JUMPA DOKTOR SEGERA KALAU
+• Muntah hijau
+• Ada darah
+• Muntah memancut
+• Batuk & susah bernafas lepas menyusu
+
+Baby korang senang sedawa ke susah? Komen "senang" atau "susah" 👇
+Follow @infosicomel untuk tips baby setiap hari.
+
+ℹ️ Info umum sahaja. Jika ragu-ragu, rujuk doktor.
+
+#infosicomel #sedawababy #baby #penjagaanbayi #bayibarulahir #ibubaru #menyusubadan #parentingmalaysia #tipsbaby #babymalaysia
+```
