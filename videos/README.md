@@ -45,6 +45,7 @@ Video tips penjagaan baby dalam bentuk animasi, format **menegak 1080×1920 (9:1
 | 37 | Baby asyik bersin, selsema ke? (ElevenLabs, zon selamat TikTok) | 64 saat | `output/37-baby-bersin.mp4` |
 | 38 | Korek telinga baby guna cotton bud? (ElevenLabs, zon selamat TikTok) | 61 saat | `output/38-cotton-bud-telinga.mp4` |
 | 39 | Baby tak sedawa lepas susu? (ElevenLabs, zon selamat TikTok) | 74 saat | `output/39-sedawa-baby.mp4` |
+| 40 | Baby terkejut sendiri masa tidur? Refleks Moro (ElevenLabs, zon selamat TikTok) | 54 saat | `output/40-refleks-moro.mp4` |
 
 ## Cara ia dibina
 

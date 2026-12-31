@@ -1280,3 +1280,37 @@ Follow @infosicomel untuk tips baby setiap hari.
 
 #infosicomel #sedawababy #baby #penjagaanbayi #bayibarulahir #ibubaru #menyusubadan #parentingmalaysia #tipsbaby #babymalaysia
 ```
+
+## 40 — Baby Terkejut Sendiri Masa Tidur? (Refleks Moro)
+
+```
+Baby tiba-tiba terkejut, tangan terangkat masa tidur? 😮 Jangan risau, itu REFLEKS MORO ✨
+
+👶 Refleks normal untuk bayi baru lahir. Biasanya bila:
+🔊 Dengar bunyi kuat
+💨 Ada gerakan mengejut
+
+👀 APA JADI
+• Baby depakan tangan & kaki
+• Kemudian tarik balik ke badan
+• Kadang-kadang sampai menangis
+
+⏳ Biasanya hilang sendiri sekitar 3–6 bulan.
+
+😴 NAK BABY TIDUR LEBIH LENA?
+• Cuba bedung
+• Pastikan baby tidur terlentang
+• Bedung longgar di bahagian pinggul
+🛑 Berhenti bedung bila baby mula cuba berguling.
+
+👩‍⚕️ JUMPA DOKTOR KALAU
+• Refleks berlaku sebelah badan je
+• Langsung tak ada refleks
+
+Baby korang selalu terkejut sendiri tak? Komen "selalu" atau "jarang" 👇
+Follow @infosicomel untuk tips baby setiap hari.
+
+ℹ️ Info umum sahaja. Jika ragu-ragu, rujuk doktor.
+
+#infosicomel #refleksmoro #babyterkejut #bedungbaby #penjagaanbayi #bayibarulahir #ibubaru #parentingmalaysia #tipsbaby #babymalaysia
+```
