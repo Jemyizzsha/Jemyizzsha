@@ -1314,3 +1314,32 @@ Follow @infosicomel untuk tips baby setiap hari.
 
 #infosicomel #refleksmoro #babyterkejut #bedungbaby #penjagaanbayi #bayibarulahir #ibubaru #parentingmalaysia #tipsbaby #babymalaysia
 ```
+
+## 41 — Warna Najis Baby: Bila Perlu Risau?
+
+```
+Tukar lampin, warna najis baby lain macam? 💩 Jom tengok warna mana normal, warna mana perlu risau!
+
+⚫ BEBERAPA HARI PERTAMA
+Hitam & melekit = mekonium. Normal 👍
+
+✅ LEPAS TU, BIASANYA NORMAL
+🟡 Kuning  🟢 Hijau  🟤 Coklat
+Warna boleh bertukar-tukar.
+
+⚠️ 3 WARNA PERLU PERHATIAN
+1️⃣ Putih / pucat / warna kapur — boleh jadi tanda masalah hati. Jumpa doktor SEGERA, terutama kalau baby masih kuning.
+2️⃣ Merah / ada darah — rujuk doktor.
+3️⃣ Hitam lagi, lepas fasa mekonium.
+
+💡 TIP
+• Tengok warna najis bawah cahaya terang
+• Ragu-ragu? Ambil gambar lampin, tunjuk pada doktor
+
+Warna najis baby korang hari ni apa? Komen warna 👇
+Follow @infosicomel untuk tips baby setiap hari.
+
+ℹ️ Info umum sahaja. Jika ragu-ragu, rujuk doktor.
+
+#infosicomel #najisbaby #warnanajis #penjagaanbayi #bayibarulahir #ibubaru #lampinbaby #parentingmalaysia #tipsbaby #babymalaysia
+```
