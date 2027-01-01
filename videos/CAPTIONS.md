@@ -1343,3 +1343,38 @@ Follow @infosicomel untuk tips baby setiap hari.
 
 #infosicomel #najisbaby #warnanajis #penjagaanbayi #bayibarulahir #ibubaru #lampinbaby #parentingmalaysia #tipsbaby #babymalaysia
 ```
+
+## 42 — Baby Tersedak Susu: Apa Nak Buat?
+
+```
+Baby tersedak masa menyusu, terbatuk-batuk? 🍼 Jangan panik! Ini apa nak buat 👇
+
+✅ MASIH BOLEH BATUK & MENANGIS?
+Tanda saluran nafas masih terbuka.
+• Berhenti menyusu
+• Dudukkan baby tegak
+• Biar dia batuk sendiri
+🚫 Jangan masukkan jari dalam mulut baby
+
+🚨 KECEMASAN KALAU BABY
+• Tak boleh menangis
+• Tak boleh batuk
+• Susah bernafas
+• Bibir jadi kebiruan
+👉 Terus telefon 999!
+
+👶 Untuk baby bawah setahun, pertolongan cemas ialah 5 tepukan belakang + 5 tekanan dada. Sangat digalakkan ibu ayah belajar kursus pertolongan cemas bayi untuk teknik yang betul.
+
+💡 NAK KURANGKAN TERSEDAK
+🍼 Susu botol: pegang botol lebih mendatar, bagi rehat sekejap-sekejap
+🤱 Susu badan: cuba posisi bersandar kalau susu laju
+
+Baby selalu sangat tersedak? Rujuk doktor.
+
+Korang pernah cemas baby tersedak? Komen "pernah" atau "belum" 👇
+Follow @infosicomel untuk tips baby setiap hari.
+
+ℹ️ Info umum sahaja. Jika ragu-ragu, rujuk doktor.
+
+#infosicomel #babytersedak #pertolongancemas #penjagaanbayi #bayibarulahir #ibubaru #menyusubadan #parentingmalaysia #tipsbaby #babymalaysia
+```
